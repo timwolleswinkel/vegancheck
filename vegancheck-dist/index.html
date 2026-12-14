@@ -238,6 +238,23 @@
         </form>
         <p class="usda-state" id="usda-state" role="status"></p>
       </div>
+      <h3 class="section-title" id="own-title">Eigene Zutatenlisten <span class="count" id="own-count">0</span></h3>
+      <div class="card own-card">
+        <p class="switch-text">Zutatenlisten, die du abgetippt oder fotografiert hast, bleiben dauerhaft auf diesem Gerät gespeichert – auch wenn der Produkt-Cache geleert wird. Beim nächsten Scan desselben Barcodes werden sie automatisch verwendet. Mit Export/Import kannst du sie sichern oder aufs nächste Handy mitnehmen.</p>
+        <ul class="own-list" id="own-list" aria-labelledby="own-title"></ul>
+        <p class="profile-empty" id="own-empty">Noch keine eigenen Zutatenlisten.</p>
+        <div class="usda-buttons">
+          <button type="button" class="btn btn-ghost" id="own-import-toggle">Importieren</button>
+          <button type="button" class="btn btn-primary" id="own-export">Exportieren</button>
+        </div>
+        <form id="own-import-form" class="own-import" hidden novalidate>
+          <label class="capture-label" for="own-import-text">Exportierten Text einfügen:</label>
+          <textarea id="own-import-text" class="textarea" rows="4" spellcheck="false" autocapitalize="off"></textarea>
+          <p class="field-error" id="own-import-error" role="alert"></p>
+          <button type="submit" class="btn btn-secondary btn-block">Übernehmen</button>
+        </form>
+        <p class="usda-state" id="own-state" role="status"></p>
+      </div>
     </section>
 
     <!-- ============ INFO ============ -->
