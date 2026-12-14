@@ -96,6 +96,12 @@
         </div>
 
         <p class="scan-hint" id="scan-hint" role="status" aria-live="polite">Barcode in den Rahmen halten</p>
+
+        <div class="quick-bar" id="quick-bar" hidden>
+          <span class="quick-dot" aria-hidden="true"></span>
+          <p class="quick-text"><strong>Schnellerfassung</strong> · <span id="quick-count">0</span> erfasst</p>
+          <button type="button" class="quick-end" id="quick-end">Beenden</button>
+        </div>
       </div>
 
       <div class="scan-actions">
@@ -108,6 +114,10 @@
           <span>Foto</span>
         </label>
         <input type="file" id="photo-input" class="visually-hidden" accept="image/*" capture="environment">
+        <button type="button" class="action action-wide" id="quick-start" aria-pressed="false">
+          <span class="action-icon" aria-hidden="true"><svg><use href="#i-photo"/></svg></span>
+          <span id="quick-start-label">Schnellerfassung starten</span>
+        </button>
       </div>
     </section>
 
@@ -243,6 +253,7 @@
         <p class="switch-text">Zutatenlisten, die du abgetippt oder fotografiert hast, bleiben dauerhaft auf diesem Gerät gespeichert – auch wenn der Produkt-Cache geleert wird. Beim nächsten Scan desselben Barcodes werden sie automatisch verwendet. Mit Export/Import kannst du sie sichern oder aufs nächste Handy mitnehmen.</p>
         <ul class="own-list" id="own-list" aria-labelledby="own-title"></ul>
         <p class="profile-empty" id="own-empty">Noch keine eigenen Zutatenlisten.</p>
+        <button type="button" class="btn btn-secondary btn-block own-quick" id="own-quick">Schnellerfassung starten</button>
         <div class="usda-buttons">
           <button type="button" class="btn btn-ghost" id="own-import-toggle">Importieren</button>
           <button type="button" class="btn btn-primary" id="own-export">Exportieren</button>
@@ -374,6 +385,32 @@
         <button type="button" class="btn btn-ghost" id="manual-cancel">Abbrechen</button>
         <button type="submit" class="btn btn-primary">Suchen</button>
       </div>
+    </form>
+  </div>
+
+  <!-- ============ SCHNELLERFASSUNG ============ -->
+  <div class="sheet-backdrop" id="quick-sheet" hidden>
+    <form class="sheet quick-sheet" id="quick-form" role="dialog" aria-modal="true" aria-labelledby="quick-title" novalidate>
+      <span class="sheet-grip" aria-hidden="true"></span>
+      <h2 id="quick-title" class="sheet-title">Zutaten erfassen</h2>
+      <p class="sheet-text quick-code" id="quick-code"></p>
+      <p class="quick-status" id="quick-status" role="status" aria-live="polite">Wird in den Datenbanken gesucht …</p>
+      <input type="file" id="quick-file" class="visually-hidden" accept="image/*" capture="environment">
+      <label for="quick-file" class="btn btn-primary btn-block" id="quick-photo" tabindex="0" role="button">
+        <svg aria-hidden="true" class="btn-icon"><use href="#i-photo"/></svg> Zutatenliste fotografieren
+      </label>
+      <div class="ocr-progress" id="quick-progress" hidden>
+        <p class="ocr-progress-text" id="quick-progress-text">Texterkennung wird geladen …</p>
+        <div class="ocr-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Fortschritt Texterkennung"><div class="ocr-progress-fill" id="quick-progress-fill"></div></div>
+      </div>
+      <label class="capture-label" for="quick-text" id="quick-text-label">Oder abtippen:</label>
+      <textarea id="quick-text" class="textarea" rows="4" placeholder="Aqua, Glycerin, …" spellcheck="false" autocapitalize="sentences"></textarea>
+      <p class="field-error" id="quick-error" role="alert"></p>
+      <div class="sheet-buttons">
+        <button type="button" class="btn btn-ghost" id="quick-skip">Überspringen</button>
+        <button type="submit" class="btn btn-primary" id="quick-save">Speichern &amp; weiter</button>
+      </div>
+      <p class="capture-fine">Texterkennung läuft auf deinem Gerät. Gespeichert wird dauerhaft unter diesem Barcode.</p>
     </form>
   </div>
 
