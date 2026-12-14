@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '1.4.2';
+  var APP_VERSION = '1.5.0';
   var ZXING_URL = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js';
   var OFF_FIELDS = [
     'code', 'product_name', 'product_name_de', 'generic_name', 'brands',
@@ -30,7 +30,8 @@
     camOk: 'vc.camera.ok',
     profile: 'vc.profile',
     usdaKey: 'vc.usdaKey',
-    settings: 'vc.settings'
+    settings: 'vc.settings',
+    own: 'vc.own.v1'
   };
 
   var VERDICTS = {
@@ -207,6 +208,71 @@
   // ---------------------------------------------------------------------------
   // Speicher: Produkt-Cache + Verlauf
   // ---------------------------------------------------------------------------
+  // Dauerhafter interner Speicher für selbst erfasste Zutatenlisten (abgetippt oder per Foto).
+  // Getrennt vom Produkt-Cache: wird nie automatisch gekürzt oder geleert – nur der Nutzer löscht.
+  var OwnStore = {
+    data: null,
+    load: function () {
+      var d = lsGet(LS.own, {});
+      this.data = d && typeof d === 'object' && !Array.isArray(d) ? d : {};
+    },
+    get: function (code) { if (!this.data) this.load(); return this.data[code] || null; },
+    all: function () {
+      if (!this.data) this.load();
+      var d = this.data;
+      return Object.keys(d).map(function (c) { return Object.assign({ code: c }, d[c]); })
+        .sort(function (a, b) { return (b.savedAt || 0) - (a.savedAt || 0); });
+    },
+    count: function () { if (!this.data) this.load(); return Object.keys(this.data).length; },
+    set: function (code, rec) {
+      if (!this.data) this.load();
+      var prev = this.data[code] || {};
+      this.data[code] = {
+        text: str(rec.text).slice(0, 5000),
+        source: rec.source === 'ocr' ? 'ocr' : 'manual',
+        name: str(rec.name) || prev.name || '',
+        brand: str(rec.brand) || prev.brand || '',
+        image: /^https:\/\//.test(str(rec.image)) ? str(rec.image) : (prev.image || ''),
+        savedAt: rec.savedAt || Date.now()
+      };
+      var ok = lsSet(LS.own, this.data);
+      if (!ok) toast('Speicher voll – eigene Zutaten konnten nicht dauerhaft gesichert werden');
+      // Browser bitten, die Daten nicht bei Speicherknappheit zu löschen (Android/Chrome; iOS ignoriert es)
+      try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { /* egal */ }
+      return ok;
+    },
+    remove: function (code) {
+      if (!this.data) this.load();
+      delete this.data[code];
+      lsSet(LS.own, this.data);
+    },
+    exportText: function () {
+      return JSON.stringify({ app: 'VeganCheck', typ: 'eigene-zutaten', version: 1, exportiert: new Date().toISOString(), eintraege: this.all() });
+    },
+    /** Führt einen Export zusammen; bei gleichem Barcode gewinnt der neuere Eintrag. → Anzahl übernommen */
+    importText: function (txt) {
+      var obj = JSON.parse(txt);
+      var list = obj && Array.isArray(obj.eintraege) ? obj.eintraege : null;
+      if (!list || obj.typ !== 'eigene-zutaten') throw new Error('Das ist kein VeganCheck-Export eigener Zutaten.');
+      if (!this.data) this.load();
+      var n = 0, self = this;
+      list.forEach(function (r) {
+        var code = str(r && r.code);
+        if (!/^\d{6,14}$/.test(code) || str(r.text).length < 3) return;
+        var cur = self.data[code];
+        if (cur && (cur.savedAt || 0) >= (Number(r.savedAt) || 0)) return;
+        self.data[code] = {
+          text: str(r.text).slice(0, 5000), source: r.source === 'ocr' ? 'ocr' : 'manual',
+          name: str(r.name).slice(0, 200), brand: str(r.brand).slice(0, 200),
+          image: /^https:\/\//.test(str(r.image)) ? str(r.image) : '', savedAt: Number(r.savedAt) || Date.now()
+        };
+        n++;
+      });
+      lsSet(LS.own, this.data);
+      return n;
+    }
+  };
+
   var Store = {
     cache: null,
     history: null,
@@ -216,11 +282,27 @@
       var hist = lsGet(LS.history, []);
       this.history = Array.isArray(hist) ? hist : [];
     },
-    getEntry: function (code) { return this.cache[code] || null; },
+    /** Cache-Eintrag, überlagert mit dauerhaft gespeicherten eigenen Zutaten (OwnStore). */
+    getEntry: function (code) {
+      var e = this.cache[code] || null;
+      var o = OwnStore.get(code);
+      if (!o) return e;
+      var base = e || (o.name || o.brand
+        ? { status: 'found', source: null, product: { code: code, product_name: o.name || '', brands: o.brand || '', image_front_small_url: o.image || '' }, fetchedAt: 0 }
+        : { status: 'missing', source: null, product: null, fetchedAt: 0 });
+      return Object.assign({}, base, { manualText: o.text, manualSource: o.source });
+    },
 
     /** entry: { status:'found'|'missing', source, product, fetchedAt, manualText? } */
     putEntry: function (code, entry) {
       this.cache[code] = entry;
+      if (entry && entry.manualText) {
+        var p = entry.product;
+        OwnStore.set(code, {
+          text: entry.manualText, source: entry.manualSource === 'ocr' ? 'ocr' : 'manual',
+          name: productName(p), brand: productBrand(p), image: p ? str(p.image_front_small_url) : ''
+        });
+      }
       this.saveCache();
     },
     saveCache: function () {
@@ -1640,7 +1722,38 @@
     return fs;
   }
 
+  function renderOwn() {
+    var list = $('own-list');
+    if (!list) return;
+    clear(list);
+    var items = OwnStore.all();
+    $('own-count').textContent = String(items.length);
+    $('own-empty').hidden = items.length > 0;
+    items.forEach(function (r) {
+      var title = r.name ? (r.brand ? r.name + ' · ' + r.brand : r.name) : 'Barcode ' + r.code;
+      var when = r.savedAt ? new Date(r.savedAt).toLocaleDateString('de-DE') : '';
+      list.appendChild(h('li', { class: 'own-item' },
+        h('a', { class: 'own-link', href: '#produkt-' + r.code },
+          h('span', { class: 'own-name', text: title }),
+          h('span', { class: 'own-sub', text: (r.source === 'ocr' ? 'Foto (OCR)' : 'Abgetippt') + (when ? ' · ' + when : '') + ' · ' + r.code })),
+        h('button', {
+          type: 'button', class: 'icon-btn', 'aria-label': 'Eigene Zutaten für ' + title + ' löschen',
+          onclick: function () {
+            confirmDialog({ title: 'Eigene Zutaten löschen?', text: title + ' – die selbst erfasste Zutatenliste wird von diesem Gerät gelöscht.' }).then(function (yes) {
+              if (!yes) return;
+              OwnStore.remove(r.code);
+              var c = Store.cache[r.code];
+              if (c) { delete c.manualText; delete c.manualSource; Store.saveCache(); }
+              renderOwn();
+              toast('Eigene Zutaten gelöscht');
+            });
+          }
+        }, icon('i-trash'))));
+    });
+  }
+
   function renderProfile() {
+    renderOwn();
     var list = $('profile-list');
     clear(list);
     var entries = Profile.data.entries;
@@ -1781,6 +1894,7 @@
             type: 'button', class: 'text-btn', onclick: function () {
               var e2 = Object.assign({}, entry);
               delete e2.manualText; delete e2.manualSource;
+              OwnStore.remove(code);
               Store.putEntry(code, e2);
               renderEntry(code, e2, {});
               toast('Eigene Zutaten verworfen');
@@ -1870,7 +1984,7 @@
     box.appendChild(photoBtn);
     box.appendChild(progWrap);
     box.appendChild(form);
-    box.appendChild(h('p', { class: 'capture-fine', text: 'Die Texterkennung läuft komplett auf deinem Gerät. Das Ergebnis wird unter diesem Barcode gespeichert.' }));
+    box.appendChild(h('p', { class: 'capture-fine', text: 'Die Texterkennung läuft komplett auf deinem Gerät. Die Zutatenliste wird dauerhaft unter diesem Barcode gespeichert (Profil › Eigene Zutatenlisten).' }));
     return box;
   }
 
@@ -2677,6 +2791,42 @@
     Array.prototype.forEach.call(document.querySelectorAll('#bls-examples [data-q]'), function (b) {
       b.addEventListener('click', function () { $('bls-query').value = b.getAttribute('data-q'); renderSearchView(); });
     });
+
+    // Eigene Zutatenlisten: Export / Import
+    if ($('own-export')) {
+      $('own-export').addEventListener('click', function () {
+        if (!OwnStore.count()) { $('own-state').textContent = 'Noch nichts zu exportieren.'; return; }
+        var txt = OwnStore.exportText();
+        var ta = $('own-import-text');
+        function showText() {
+          $('own-import-form').hidden = false;
+          document.querySelector('label[for="own-import-text"]').textContent = 'Dein Export – kopieren und z. B. in einer Notiz sichern:';
+          ta.value = txt; ta.focus(); ta.select();
+          $('own-state').textContent = 'Text markiert – kopieren und z. B. in einer Notiz sichern.';
+        }
+        try {
+          navigator.clipboard.writeText(txt).then(function () {
+            $('own-state').textContent = OwnStore.count() + ' Einträge in die Zwischenablage kopiert – z. B. in einer Notiz sichern.';
+          }, showText);
+        } catch (e) { showText(); }
+      });
+      $('own-import-toggle').addEventListener('click', function () {
+        var f = $('own-import-form'); f.hidden = !f.hidden;
+        if (!f.hidden) { document.querySelector('label[for="own-import-text"]').textContent = 'Exportierten Text einfügen:'; $('own-import-text').value = ''; $('own-import-text').focus(); }
+      });
+      $('own-import-text').addEventListener('input', function () { $('own-import-error').textContent = ''; });
+      $('own-import-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        try {
+          var n = OwnStore.importText($('own-import-text').value);
+          $('own-import-form').hidden = true;
+          $('own-state').textContent = n + ' Einträge übernommen.';
+          renderOwn();
+        } catch (err) {
+          $('own-import-error').textContent = err && /VeganCheck/.test(err.message) ? err.message : 'Der Text konnte nicht gelesen werden – bitte den kompletten Export einfügen.';
+        }
+      });
+    }
 
     // USDA-Schlüssel (nur lokal)
     renderUsdaState();
