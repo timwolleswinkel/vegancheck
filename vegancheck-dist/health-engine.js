@@ -155,6 +155,8 @@ const MILK_EXCLUDE = [
   '(?:coconut|almond|oat|soy|soya|rice|cashew|plant|pea|hemp|hazelnut|nut)[-\\s]?(?:milk|cream|yogh?urt|butter|cheese|drink)',
   'kakaobutter', 'cocoa\\s?butter', 'shea\\s?butter', 'erdnussbutter', 'peanut\\s?butter', 'nussbutter', 'sesambutter',
   'butternut', 'butternuss', 'apfelbutter',
+  // INCI (Kosmetik): "Butyrospermum Parkii (Shea) Butter", "Theobroma Cacao Seed Butter", "Mangifera Indica Seed Butter"
+  '(?:parkii|butyrospermum|nucifera|indica|gratissima|europaea|argania|spinosa|murumuru|cupuacu|grandiflorum|kokum|illipe|shorea|garcinia|astrocaryum|irvingia|madhuca|orbignya|babassu|seed|kernel|fruit|mango|avocado|olive|aloe)\\s*(?:\\([\\p{L}\\s]+\\)\\s*)?butter',
   'milchs[äa]ure\\p{L}*', 'milchsaeure\\p{L}*', 'milchsauer\\p{L}*', 'lactic\\s+acid', 'acide\\s+lactique', 'acido\\s+lattico',
   'lait\\s+(?:de|d\')\\s*(?:coco|amande|soja|riz|avoine)', 'latte\\s+di\\s+(?:cocco|mandorla|soia|riso|avena)', 'kokosmelk',
   'milk\\s?thistle', 'cream\\s+of\\s+tartar', 'vegan\\p{L}*\\s+(?:käse|kaese|cheese|butter|joghurt)', 'käse-?(?:alternative|ersatz)',
