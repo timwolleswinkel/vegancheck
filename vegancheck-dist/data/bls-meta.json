@@ -1,0 +1,257 @@
+{
+ "name": "Bundeslebensmittelschlüssel (BLS)",
+ "version": "4.0",
+ "publisher": "Max Rubner-Institut",
+ "license": "CC BY 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+ "citation": "Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0. Karlsruhe. DOI: 10.25826/Data20251217-134202-0. Lizenz: CC BY 4.0",
+ "doi": "10.25826/Data20251217-134202-0",
+ "url": "https://blsdb.de",
+ "sample": false,
+ "sampleNote": null,
+ "source": "BLS_4_0_Daten_2025_DE.xlsx",
+ "generated": "2026-12-13T18:13:14+00:00",
+ "count": 7140,
+ "per": "100 g essbarer Anteil",
+ "notes": [
+  "Kompaktformat: k ist ein Array in der Reihenfolge von cols; null = kein Wert ('-'), abgeschnittene Endpositionen = 0. p/v fehlen, wenn null. 'TR' (Spuren), '<LOQ', '<LOD' sind als 0 gespeichert.",
+  "Salz = NACL; falls nicht vorhanden aus Natrium × 2,5.",
+  "g = Hauptgruppe aus dem 1. Buchstaben des BLS-Codes.",
+  "p = Zubereitung, aus dem Namen abgeleitet (Fallback: 6. Code-Stelle 3 = gekocht).",
+  "v = heuristische Vegan-Einschätzung aus Gruppe, Name und Cholesterin/Retinol-Signal (tierisch = Fleisch/Fisch/Gelatine, vegetarisch = Milch/Ei/Honig, null = unklar). Keine Garantie."
+ ],
+ "groups": {
+  "B": "Brot, Brötchen",
+  "C": "Getreide, Reis",
+  "D": "Kuchen, Gebäck",
+  "E": "Eier, Teigwaren",
+  "F": "Obst",
+  "G": "Gemüse",
+  "H": "Hülsenfrüchte, Nüsse, Soja",
+  "K": "Kartoffeln, Pilze",
+  "M": "Milch, Käse",
+  "N": "Getränke",
+  "P": "Alkoholische Getränke",
+  "Q": "Fette, Öle",
+  "R": "Gewürze, Saucen, Backzutaten",
+  "S": "Süßwaren, Zucker, Honig",
+  "T": "Fisch, Meeresfrüchte",
+  "U": "Fleisch",
+  "V": "Wild, Geflügel, Innereien",
+  "W": "Wurst, Fleischwaren",
+  "X": "Gerichte, überw. pflanzlich",
+  "Y": "Gerichte, überw. tierisch"
+ },
+ "cols": [
+  "e",
+  "pr",
+  "f",
+  "fs",
+  "ch",
+  "su",
+  "fi",
+  "sa",
+  "ca",
+  "fe",
+  "zn",
+  "mg",
+  "k",
+  "i",
+  "fo",
+  "c",
+  "ala",
+  "n3",
+  "fru",
+  "b12",
+  "d",
+  "lac",
+  "chol",
+  "sor",
+  "epa",
+  "dha"
+ ],
+ "components": {
+  "e": {
+   "key": "energy-kcal",
+   "label": "Energie",
+   "unit": "kcal",
+   "bls": "ENERCC",
+   "header": "ENERCC Energie (Kilokalorien) [kcal/100g]"
+  },
+  "pr": {
+   "key": "proteins",
+   "label": "Eiweiß",
+   "unit": "g",
+   "bls": "PROT625",
+   "header": "PROT625 Protein (Nx6,25) [g/100g]"
+  },
+  "f": {
+   "key": "fat",
+   "label": "Fett",
+   "unit": "g",
+   "bls": "FAT",
+   "header": "FAT Fett [g/100g]"
+  },
+  "fs": {
+   "key": "saturated-fat",
+   "label": "davon gesättigte Fettsäuren",
+   "unit": "g",
+   "bls": "FASAT",
+   "header": "FASAT Fettsäuren, gesättigt, gesamt [g/100g]"
+  },
+  "ch": {
+   "key": "carbohydrates",
+   "label": "Kohlenhydrate",
+   "unit": "g",
+   "bls": "CHO",
+   "header": "CHO Kohlenhydrate, verfügbar [g/100g]"
+  },
+  "su": {
+   "key": "sugars",
+   "label": "davon Zucker",
+   "unit": "g",
+   "bls": "SUGAR",
+   "header": "SUGAR Zucker (Mono- und Disaccharide), gesamt [g/100g]"
+  },
+  "fi": {
+   "key": "fiber",
+   "label": "Ballaststoffe",
+   "unit": "g",
+   "bls": "FIBT",
+   "header": "FIBT Ballaststoffe, gesamt [g/100g]"
+  },
+  "sa": {
+   "key": "salt",
+   "label": "Salz",
+   "unit": "g",
+   "bls": "NACL",
+   "header": "NACL Salz (Natriumchlorid) [g/100g]"
+  },
+  "ca": {
+   "key": "calcium",
+   "label": "Calcium",
+   "unit": "mg",
+   "bls": "CA",
+   "header": "CA Calcium [mg/100g]"
+  },
+  "fe": {
+   "key": "iron",
+   "label": "Eisen",
+   "unit": "mg",
+   "bls": "FE",
+   "header": "FE Eisen [mg/100g]"
+  },
+  "zn": {
+   "key": "zinc",
+   "label": "Zink",
+   "unit": "mg",
+   "bls": "ZN",
+   "header": "ZN Zink [mg/100g]"
+  },
+  "mg": {
+   "key": "magnesium",
+   "label": "Magnesium",
+   "unit": "mg",
+   "bls": "MG",
+   "header": "MG Magnesium [mg/100g]"
+  },
+  "k": {
+   "key": "potassium",
+   "label": "Kalium",
+   "unit": "mg",
+   "bls": "K",
+   "header": "K Kalium [mg/100g]"
+  },
+  "i": {
+   "key": "iodine",
+   "label": "Jod",
+   "unit": "µg",
+   "bls": "ID",
+   "header": "ID Iodid [µg/100g]"
+  },
+  "fo": {
+   "key": "folates",
+   "label": "Folat",
+   "unit": "µg",
+   "bls": "FOL",
+   "header": "FOL Folat-Äquivalent [µg/100g]"
+  },
+  "c": {
+   "key": "vitamin-c",
+   "label": "Vitamin C",
+   "unit": "mg",
+   "bls": "VITC",
+   "header": "VITC Vitamin C [mg/100g]"
+  },
+  "ala": {
+   "key": "alpha-linolenic-acid",
+   "label": "Alpha-Linolensäure (ALA, Omega-3)",
+   "unit": "g",
+   "bls": "F18:3CN3",
+   "header": "F18:3CN3 Fettsäure C18:3 n-3 all-cis (Alpha-Linolensäure) [g/100g]"
+  },
+  "n3": {
+   "key": "omega-3-fat",
+   "label": "Omega-3-Fettsäuren, gesamt",
+   "unit": "g",
+   "bls": "FAPUN3",
+   "header": "FAPUN3 Fettsäuren, mehrfach ungesättigt n-3 (Omega-3), gesamt [g/100g]"
+  },
+  "fru": {
+   "key": "fructose",
+   "label": "Fruktose",
+   "unit": "g",
+   "bls": "FRUS",
+   "header": "FRUS Fructose [g/100g]"
+  },
+  "b12": {
+   "key": "vitamin-b12",
+   "label": "Vitamin B12",
+   "unit": "µg",
+   "bls": "VITB12",
+   "header": "VITB12 Vitamin B12 (Cobalamine) [µg/100g]"
+  },
+  "d": {
+   "key": "vitamin-d",
+   "label": "Vitamin D",
+   "unit": "µg",
+   "bls": "VITD",
+   "header": "VITD Vitamin D [µg/100g]"
+  },
+  "lac": {
+   "key": "lactose",
+   "label": "Laktose",
+   "unit": "g",
+   "bls": "LACS",
+   "header": "LACS Lactose [g/100g]"
+  },
+  "chol": {
+   "key": "cholesterol",
+   "label": "Cholesterin",
+   "unit": "mg",
+   "bls": "CHORL",
+   "header": "CHORL Cholesterin [mg/100g]"
+  },
+  "sor": {
+   "key": "sorbitol",
+   "label": "Sorbit",
+   "unit": "g",
+   "bls": "SORTL",
+   "header": "SORTL Sorbit [g/100g]"
+  },
+  "epa": {
+   "key": "eicosapentaenoic-acid",
+   "label": "EPA (Omega-3)",
+   "unit": "g",
+   "bls": "F20:5CN3",
+   "header": "F20:5CN3 Fettsäure C20:5 n-3 all-cis (Eicosapentaensäure) [g/100g]"
+  },
+  "dha": {
+   "key": "docosahexaenoic-acid",
+   "label": "DHA (Omega-3)",
+   "unit": "g",
+   "bls": "F22:6CN3",
+   "header": "F22:6CN3 Fettsäure C22:6 n-3 all-cis (Docosahexaensäure) [g/100g]"
+  }
+ }
+}

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VeganCheck – Barcode scannen, vegan prüfen</title>
+  <meta name="description" content="Barcode scannen und sofort sehen, ob ein Produkt vegan ist. Kostenlos, ohne Konto, mit Daten von Open Food Facts.">
+  <meta name="theme-color" content="#0f5132" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#06130d" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="VeganCheck">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://world.openfoodfacts.org" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- SVG-Icon-Sprite (keine Emojis als Icons) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 9v6M10 9v6M13 9v6M17 9v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 3v5h5M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5 19 13 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-torch" viewBox="0 0 24 24"><path d="M8 2h8v4l-2 4v11a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V10L8 6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 6h8M12 13v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-keypad" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="6" cy="5" r="1.7"/><circle cx="12" cy="5" r="1.7"/><circle cx="18" cy="5" r="1.7"/><circle cx="6" cy="11" r="1.7"/><circle cx="12" cy="11" r="1.7"/><circle cx="18" cy="11" r="1.7"/><circle cx="6" cy="17" r="1.7"/><circle cx="12" cy="17" r="1.7"/><circle cx="18" cy="17" r="1.7"/><circle cx="12" cy="22" r="1.4"/></g></symbol>
+      <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12.5" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 5 10 3h4l1.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+      <symbol id="i-question" viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 1.9V15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="19" r="1.4" fill="currentColor"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 8v5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17" r="1.5" fill="currentColor"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-star-fill" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-camera-off" viewBox="0 0 24 24"><path d="M3 3l18 18M9.5 5H15l1.5 2H19a2 2 0 0 1 2 2v8.5M17 20H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.9 10.5a3.5 3.5 0 0 0 4.7 4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z M3.5 7.5 12 12l8.5-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+      <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M3 3l18 18M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5-2.7M19 13a10 10 0 0 0-2.4-1.7M2 9.5a15 15 0 0 1 4.5-2.8M22 9.5A15 15 0 0 0 11 5.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="20" r="1.3" fill="currentColor"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.4 7 10 4-1.6 7-5.5 7-10V6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1-4 4.2-6 8-6s7 2 8 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.3 1.6 1 2.5 2 3 0-3 0-5.5 1-8.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+      <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 7.5c-1.5-1-5.5-1.5-7 2s.5 9.5 4 11c1.2.5 2 0 3 0s1.8.5 3 0c3.5-1.5 5.5-7.5 4-11s-5.5-3-7-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 7.5c0-2 1-3.5 3-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+      <symbol id="i-rabbit" viewBox="0 0 24 24"><path d="M9 10C7.5 7 7 3.5 8.5 3s3 3 3.3 6.5M15 10c1.5-3 2-6.5.5-7s-3 3-3.3 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 16a6 6 0 0 1 12 0c0 3-2.7 5-6 5s-6-2-6-5Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="15.5" r="1" fill="currentColor"/><circle cx="14" cy="15.5" r="1" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <main id="main" class="app">
+
+    <!-- ============ SCANNEN ============ -->
+    <section id="view-scan" class="view view-scan" data-view="scan" aria-labelledby="scan-title" hidden>
+      <div class="camera" id="camera">
+        <video id="video" class="camera-video" playsinline muted autoplay aria-hidden="true"></video>
+        <div class="camera-shade" aria-hidden="true"></div>
+
+        <header class="scan-top">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true"><svg><use href="#i-leaf"/></svg></span>
+            <h1 id="scan-title" class="brand-name">Vegan<span>Check</span></h1>
+          </div>
+          <button type="button" class="round-btn" id="torch-btn" aria-pressed="false" aria-label="Taschenlampe einschalten" hidden>
+            <svg aria-hidden="true"><use href="#i-torch"/></svg>
+          </button>
+        </header>
+
+        <nav class="mode-switch on-dark" aria-label="Modus">
+          <a href="#scan" class="mode" aria-current="page">Barcode scannen</a>
+          <a href="#suche" class="mode">Lebensmittel suchen</a>
+        </nav>
+
+        <div class="viewfinder" id="viewfinder" aria-hidden="true">
+          <span class="corner tl"></span><span class="corner tr"></span>
+          <span class="corner bl"></span><span class="corner br"></span>
+          <span class="laser"></span>
+        </div>
+
+        <div class="camera-state" id="camera-state" hidden>
+          <span class="state-icon" aria-hidden="true"><svg><use href="#i-camera-off"/></svg></span>
+          <p class="state-title" id="camera-state-title">Kamera ist aus</p>
+          <p class="state-text" id="camera-state-text">Tippe auf „Kamera starten“, um Barcodes zu scannen.</p>
+          <button type="button" class="btn btn-primary" id="camera-start">Kamera starten</button>
+        </div>
+
+        <p class="scan-hint" id="scan-hint" role="status" aria-live="polite">Barcode in den Rahmen halten</p>
+      </div>
+
+      <div class="scan-actions">
+        <button type="button" class="action" id="manual-open">
+          <span class="action-icon" aria-hidden="true"><svg><use href="#i-keypad"/></svg></span>
+          <span>Eintippen</span>
+        </button>
+        <label class="action" for="photo-input">
+          <span class="action-icon" aria-hidden="true"><svg><use href="#i-photo"/></svg></span>
+          <span>Foto</span>
+        </label>
+        <input type="file" id="photo-input" class="visually-hidden" accept="image/*" capture="environment">
+      </div>
+    </section>
+
+
+    <!-- ============ LEBENSMITTEL SUCHEN (BLS) ============ -->
+    <section id="view-search" class="view view-page" data-view="search" aria-labelledby="search-title" hidden>
+      <nav class="mode-switch" aria-label="Modus">
+        <a href="#scan" class="mode">Barcode scannen</a>
+        <a href="#suche" class="mode" aria-current="page">Lebensmittel suchen</a>
+      </nav>
+      <header class="page-head">
+        <h2 id="search-title">Lebensmittel suchen</h2>
+      </header>
+      <p class="page-lead">Für Lebensmittel ohne Barcode – Obst, Gemüse, Brötchen vom Bäcker. Daten aus dem Bundeslebensmittelschlüssel.</p>
+      <p class="sample-banner" id="bls-sample" hidden></p>
+      <div class="search">
+        <svg aria-hidden="true"><use href="#i-search"/></svg>
+        <label class="visually-hidden" for="bls-query">Lebensmittel suchen</label>
+        <input id="bls-query" class="input" type="search" placeholder="z. B. Karotte, Apfel, Brötchen" autocomplete="off" enterkeyhint="search" autocapitalize="off">
+      </div>
+      <div class="filter-chips" id="bls-prep" role="group" aria-label="Zubereitung filtern"></div>
+      <p class="search-status" id="bls-status" role="status" aria-live="polite"></p>
+      <ul class="bls-list" id="bls-results" aria-label="Suchergebnisse"></ul>
+      <div class="bls-examples" id="bls-examples">
+        <p class="cat-title">Beispiele</p>
+        <div class="cat-chips">
+          <button type="button" class="cat-chip" data-q="Karotte">Karotte</button>
+          <button type="button" class="cat-chip" data-q="Apfel">Apfel</button>
+          <button type="button" class="cat-chip" data-q="Linsen">Linsen</button>
+          <button type="button" class="cat-chip" data-q="Brötchen">Brötchen</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ERGEBNIS ============ -->
+    <section id="view-result" class="view view-result" data-view="result" aria-labelledby="result-title" hidden>
+      <header class="topbar">
+        <button type="button" class="icon-btn" id="result-back" aria-label="Zurück">
+          <svg aria-hidden="true"><use href="#i-back"/></svg>
+        </button>
+        <h2 class="topbar-title" id="result-title">Ergebnis</h2>
+        <button type="button" class="icon-btn" id="result-fav" aria-pressed="false" aria-label="Als Favorit merken" hidden>
+          <svg aria-hidden="true"><use href="#i-star"/></svg>
+        </button>
+      </header>
+      <div class="result-scroll" id="result-content" tabindex="-1">
+        <!-- wird von app.js gefüllt -->
+      </div>
+      <div class="result-footer">
+        <button type="button" class="btn btn-primary btn-block" id="scan-next">
+          <svg aria-hidden="true"><use href="#i-scan"/></svg>
+          Nächstes Produkt scannen
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ VERLAUF ============ -->
+    <section id="view-history" class="view view-page" data-view="history" aria-labelledby="history-title" hidden>
+      <header class="page-head">
+        <h2 id="history-title">Verlauf</h2>
+        <button type="button" class="text-btn danger" id="history-clear" hidden>Alles löschen</button>
+      </header>
+      <div class="segmented" role="tablist" aria-label="Verlauf filtern" id="history-filter" hidden>
+        <button type="button" role="tab" class="seg" data-filter="all" aria-selected="true">Alle</button>
+        <button type="button" role="tab" class="seg" data-filter="fav" aria-selected="false">Favoriten</button>
+      </div>
+      <ul class="history-list" id="history-list" aria-label="Gescannte Produkte"></ul>
+      <div class="empty" id="history-empty" hidden>
+        <span class="empty-icon" aria-hidden="true"><svg><use href="#i-history"/></svg></span>
+        <p class="empty-title" id="history-empty-title">Noch nichts gescannt</p>
+        <p class="empty-text" id="history-empty-text">Deine gescannten Produkte erscheinen hier – auch offline.</p>
+        <a class="btn btn-primary" href="#scan">Jetzt scannen</a>
+      </div>
+    </section>
+
+
+    <!-- ============ PROFIL ============ -->
+    <section id="view-profile" class="view view-page" data-view="profile" aria-labelledby="profile-title" hidden>
+      <header class="page-head">
+        <h2 id="profile-title">Profil</h2>
+      </header>
+      <p class="page-lead">Wähle aus, worauf du reagierst. Jedes gescannte Produkt wird dann zusätzlich für dich geprüft. Dein Profil bleibt nur auf diesem Gerät.</p>
+
+      <div class="explain-grid">
+        <div class="explain">
+          <p class="explain-title"><span class="dot t-allergie"></span>Allergie</p>
+          <p>Reaktion des Immunsystems. Schon kleinste Mengen und Spuren können relevant sein.</p>
+        </div>
+        <div class="explain">
+          <p class="explain-title"><span class="dot t-unvertraeglichkeit"></span>Unverträglichkeit</p>
+          <p>Meist dosisabhängig, z.&nbsp;B. durch Enzymmangel (Laktose). Kleine Mengen gehen oft.</p>
+        </div>
+      </div>
+
+      <h3 class="section-title" id="profile-mine-title">Meine Einträge <span class="count" id="profile-count">0</span></h3>
+      <ul class="profile-list" id="profile-list" aria-labelledby="profile-mine-title"></ul>
+      <p class="profile-empty" id="profile-empty">Noch nichts ausgewählt. Füge unten Allergene oder Unverträglichkeiten hinzu.</p>
+
+      <h3 class="section-title" id="catalog-title">Hinzufügen</h3>
+      <div class="search">
+        <svg aria-hidden="true"><use href="#i-search"/></svg>
+        <label class="visually-hidden" for="catalog-search">Allergene und Unverträglichkeiten durchsuchen</label>
+        <input id="catalog-search" class="input" type="search" placeholder="Suchen, z. B. Apfel, Soja, Laktose" autocomplete="off" enterkeyhint="search">
+      </div>
+      <div id="catalog" class="catalog" aria-labelledby="catalog-title"></div>
+      <p class="profile-empty" id="catalog-empty" hidden>Nichts gefunden.</p>
+      <p class="profile-empty" id="catalog-missing" hidden>Das Allergie-Modul (health-engine.js) konnte nicht geladen werden.</p>
+
+      <h3 class="section-title">Anzeige</h3>
+      <div class="card switch-row">
+        <label for="show-vegan" class="switch-label">
+          <span class="switch-title">Vegan-Check anzeigen</span>
+          <span class="switch-text">Das Vegan-Urteil im Ergebnis zeigen</span>
+        </label>
+        <input type="checkbox" id="show-vegan" class="switch" role="switch" checked>
+      </div>
+      <h3 class="section-title">Zusätzliche Datenquellen</h3>
+      <div class="card usda-card">
+        <p class="switch-title">USDA FoodData Central (optional)</p>
+        <p class="switch-text">Findet viele US-Produkte inkl. Zutaten. Dafür brauchst du einen eigenen, kostenlosen API-Schlüssel: <a href="https://fdc.nal.usda.gov/api-key-signup" target="_blank" rel="noopener">hier anmelden</a>. Der Schlüssel bleibt nur auf diesem Gerät.</p>
+        <form id="usda-form" class="usda-form" novalidate>
+          <label class="visually-hidden" for="usda-key">USDA-API-Schlüssel</label>
+          <input id="usda-key" class="input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="API-Schlüssel einfügen">
+          <div class="usda-buttons">
+            <button type="button" class="btn btn-ghost" id="usda-clear">Entfernen</button>
+            <button type="submit" class="btn btn-primary">Speichern</button>
+          </div>
+        </form>
+        <p class="usda-state" id="usda-state" role="status"></p>
+      </div>
+    </section>
+
+    <!-- ============ INFO ============ -->
+    <section id="view-info" class="view view-page" data-view="info" aria-labelledby="info-title" hidden>
+      <header class="page-head">
+        <h2 id="info-title">Info</h2>
+      </header>
+
+      <div class="info-hero">
+        <span class="brand-mark big" aria-hidden="true"><svg><use href="#i-leaf"/></svg></span>
+        <div>
+          <p class="info-hero-title">VeganCheck</p>
+          <p class="info-hero-text">Kostenlos, ohne Konto, ohne Credits. Deine Daten bleiben auf deinem Gerät.</p>
+        </div>
+      </div>
+
+      <article class="card prose">
+        <h3>So entsteht das Urteil</h3>
+        <ol>
+          <li>Der Barcode wird gelesen und bei <strong>Open Food Facts</strong> nachgeschlagen (bei Kosmetik bei Open Beauty Facts).</li>
+          <li>Die Zutatenliste, Siegel (z.&nbsp;B. „vegan“) und Zusatzstoffe werden auf tierische Bestandteile geprüft.</li>
+          <li>Jede Zutat wird eingestuft: <span class="pill pill-bad">problematisch</span> <span class="pill pill-warn">prüfen</span> <span class="pill pill-good">unbedenklich</span></li>
+          <li>Daraus ergibt sich das Urteil und eine Sicherheit in Prozent.</li>
+        </ol>
+        <dl class="legend">
+          <div><dt><span class="dot v-vegan"></span>Vegan</dt><dd>Keine tierischen Zutaten, oft mit Vegan-Siegel.</dd></div>
+          <div><dt><span class="dot v-vermutlich-vegan"></span>Vermutlich vegan</dt><dd>Nichts Tierisches gefunden, aber nicht ausdrücklich gekennzeichnet.</dd></div>
+          <div><dt><span class="dot v-unklar"></span>Unklar</dt><dd>Zutaten, die tierisch oder pflanzlich sein können (z.&nbsp;B. Aromen, E471, Vitamin D3).</dd></div>
+          <div><dt><span class="dot v-nicht-vegan"></span>Nicht vegan</dt><dd>Enthält sicher tierische Bestandteile.</dd></div>
+          <div><dt><span class="dot v-unbekannt"></span>Unbekannt</dt><dd>Keine Zutatenliste vorhanden.</dd></div>
+        </dl>
+        <p><strong>Spuren</strong> („Kann Spuren von Milch enthalten“) betreffen das Urteil nicht: Sie weisen nur auf mögliche Verunreinigungen in der Produktion hin.</p>
+      </article>
+
+      <article class="card prose notice">
+        <h3>Ohne Gewähr</h3>
+        <p>Die Einschätzung erfolgt automatisch und ohne Gewähr. Rezepturen ändern sich, und die Daten werden von Freiwilligen gepflegt. <strong>Prüfe im Zweifel immer die Zutatenliste auf der Packung.</strong></p>
+      </article>
+
+      <article class="card prose notice">
+        <h3>Allergien &amp; Unverträglichkeiten</h3>
+        <p><strong>VeganCheck ersetzt keine ärztliche Beratung.</strong> Die Prüfung gleicht Zutatenliste und Allergenangaben aus Open Food Facts mit deinem Profil ab – Daten können fehlen, veraltet oder falsch sein.</p>
+        <p>Spuren-Angaben („Kann Spuren von … enthalten“) sind freiwillig. Fehlt ein Spurenhinweis, heißt das <strong>nicht</strong>, dass das Produkt frei davon ist.</p>
+        <p>Ob ein Produkt erhitzt wurde, wird nur geschätzt. Bei schweren Allergien gilt immer die Packung – frag im Zweifel den Hersteller oder deine Ärztin/deinen Arzt.</p>
+        <p>Dein Profil wird nur lokal in deinem Browser gespeichert und nie übertragen.</p>
+      </article>
+
+      <article class="card prose" id="cf-info">
+        <h3>Tierversuche &amp; cruelty-free</h3>
+        <p><strong>Cruelty-free ist nicht dasselbe wie vegan.</strong> Cruelty-free bedeutet: Weder das Produkt noch seine Inhaltsstoffe wurden an Tieren getestet. Ein cruelty-free Produkt kann trotzdem Bienenwachs, Lanolin oder Karmin enthalten – und ein veganes Produkt kann von einer Marke stammen, die Tierversuche durchführen lässt.</p>
+        <p><strong>Das EU-Verbot ist kein Zertifikat.</strong> Seit 2013 dürfen in der EU keine Kosmetika verkauft werden, die an Tieren getestet wurden. Marken, die auch außerhalb der EU verkaufen, können dort aber testen (lassen), und für Chemikalien-Zulassungen (REACH) sind Tests teils weiterhin vorgeschrieben. Unabhängige Siegel wie Leaping Bunny prüfen auch Lieferanten und den Mutterkonzern.</p>
+        <p id="cf-method" hidden></p>
+        <div id="cf-certs-wrap" hidden>
+          <p><strong>Zertifikate</strong></p>
+          <ul class="sources" id="cf-certs"></ul>
+        </div>
+        <p><strong>Marken durchsuchen</strong></p>
+        <div class="search">
+          <svg aria-hidden="true"><use href="#i-search"/></svg>
+          <label class="visually-hidden" for="cf-brand-q">Marken durchsuchen</label>
+          <input id="cf-brand-q" class="input" type="search" placeholder="Marke, z. B. alverde" autocomplete="off" enterkeyhint="search">
+        </div>
+        <p class="search-status" id="cf-brand-status" role="status" aria-live="polite"></p>
+        <ul class="cf-list" id="cf-brand-list" aria-label="Marken"></ul>
+      </article>
+
+      <article class="card prose">
+        <h3>Datenquellen</h3>
+        <ul class="sources">
+          <li><strong>Open Food Facts</strong>, Open Beauty Facts, Open Pet Food Facts, Open Products Facts – freie Datenbanken von Freiwilligen. Datenbank: <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">Open Database License (ODbL)</a>, Inhalte: Database Contents License, Bilder: CC BY-SA.</li>
+          <li><strong>USDA FoodData Central</strong> (optional, eigener API-Schlüssel) – U.S. Department of Agriculture, Public Domain (CC0).</li>
+          <li><strong>UPCitemdb</strong> – nur Produktname, Marke und Bild als letzter Notbehelf, keine Zutaten.</li>
+          <li><strong>Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0. Karlsruhe.</strong> Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a>. DOI <a href="https://doi.org/10.25826/Data20251217-134202-0" target="_blank" rel="noopener">10.25826/Data20251217-134202-0</a>, <a href="https://blsdb.de" target="_blank" rel="noopener">blsdb.de</a>. Für die Lebensmittelsuche und als Vergleichswert.</li>
+          <li><strong>Tierversuche</strong> – eigene, kuratierte Liste von 130 Marken (Stand 13.12.2026) mit Verweisen auf die offiziellen Listen der Zertifizierer (z. B. Leaping Bunny, PETA); deine eigenen Einträge bleiben auf deinem Gerät.</li>
+          <li><strong>PETA Deutschland: „Firmen, die nicht an Tieren testen“</strong> (<a href="https://tierversuchsfrei.peta-approved.de/wp-content/uploads/firmen-die-nicht-an-tieren-testen.pdf" target="_blank" rel="noopener">PDF</a>, Stand 11.02.2025, 1.104 Firmen) – eingelesen für die private, nicht-kommerzielle Nutzung; der aktuelle Stand kann abweichen.</li>
+          <li><strong>Barnivore</strong> – nur verlinkt (Wein, Bier, Spirituosen). VeganCheck ist nicht mit Barnivore verbunden.</li>
+          <li><strong>Eigenes Foto (OCR)</strong> – Texterkennung mit Tesseract.js direkt auf deinem Gerät.</li>
+        </ul>
+        <p>Fehlt ein Produkt oder ist es falsch? Du kannst es direkt bei Open Food Facts ergänzen – das hilft allen.</p>
+      </article>
+
+      <article class="card prose">
+        <h3>Datenschutz</h3>
+        <p>VeganCheck hat keinen eigenen Server. Gescannte Barcodes werden an Open Food Facts gesendet (und nur falls nötig an UPCitemdb bzw. – mit deinem Schlüssel – an USDA); Fotos für die Texterkennung verlassen dein Gerät nicht; Verlauf, Favoriten und dein Allergie-Profil liegen ausschließlich im Speicher deines Browsers. Das Kamerabild verlässt dein Gerät nicht.</p>
+      </article>
+
+      <p class="fineprint">Version <span id="app-version"></span></p>
+    </section>
+  </main>
+
+  <!-- ============ TAB-LEISTE ============ -->
+  <nav class="tabbar" aria-label="Hauptnavigation">
+    <a href="#scan" class="tab" data-tab="scan">
+      <svg aria-hidden="true"><use href="#i-scan"/></svg><span>Scannen</span>
+    </a>
+    <a href="#verlauf" class="tab" data-tab="history">
+      <svg aria-hidden="true"><use href="#i-history"/></svg><span>Verlauf</span>
+    </a>
+    <a href="#profil" class="tab" data-tab="profile">
+      <svg aria-hidden="true"><use href="#i-user"/></svg><span>Profil</span>
+    </a>
+    <a href="#info" class="tab" data-tab="info">
+      <svg aria-hidden="true"><use href="#i-info"/></svg><span>Info</span>
+    </a>
+  </nav>
+
+  <!-- ============ MANUELLE EINGABE (Bottom Sheet) ============ -->
+  <div class="sheet-backdrop" id="manual-sheet" hidden>
+    <form class="sheet" id="manual-form" role="dialog" aria-modal="true" aria-labelledby="manual-title" novalidate>
+      <span class="sheet-grip" aria-hidden="true"></span>
+      <h2 id="manual-title" class="sheet-title">Barcode eingeben</h2>
+      <p class="sheet-text">Die Ziffern unter dem Strichcode (8, 12 oder 13 Stellen).</p>
+      <label class="visually-hidden" for="manual-code">Barcode-Nummer</label>
+      <input id="manual-code" class="input input-code" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" enterkeyhint="search" maxlength="14" placeholder="z. B. 4001686301265" aria-describedby="manual-error">
+      <p class="field-error" id="manual-error" role="alert"></p>
+      <div class="sheet-buttons">
+        <button type="button" class="btn btn-ghost" id="manual-cancel">Abbrechen</button>
+        <button type="submit" class="btn btn-primary">Suchen</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ============ BESTÄTIGUNGSDIALOG ============ -->
+  <div class="dialog-backdrop" id="confirm" hidden>
+    <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+      <h2 class="dialog-title" id="confirm-title">Sicher?</h2>
+      <p class="dialog-text" id="confirm-text"></p>
+      <div class="dialog-buttons">
+        <button type="button" class="btn btn-ghost" id="confirm-no">Abbrechen</button>
+        <button type="button" class="btn btn-danger" id="confirm-yes">Löschen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TOAST ============ -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Lade-Overlay -->
+  <div class="loading" id="loading" hidden>
+    <div class="loading-card" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <p id="loading-text">Produkt wird gesucht …</p>
+      <p class="loading-code" id="loading-code"></p>
+    </div>
+  </div>
+
+  <noscript><p class="noscript">VeganCheck benötigt JavaScript.</p></noscript>
+
+  <script src="vegan-engine.js"></script>
+  <script src="health-engine.js"></script>
+  <script src="bls-engine.js"></script>
+  <script src="sources.js"></script>
+  <script src="cf-engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

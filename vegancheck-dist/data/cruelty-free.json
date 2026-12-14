@@ -1,0 +1,3082 @@
+[
+ {
+  "brand": "Garnier",
+  "aliases": [
+   "Garnier Fructis",
+   "Garnier Skin Active"
+  ],
+  "owner": "L'Oréal",
+  "parent": "L'Oréal",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreeinternational.org/approved-brands/listing/garnier/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Garnier ist bei Cruelty Free International (Leaping Bunny) gelistet und laut Cruelty-Free Kitty nicht mehr in China im Handel. PETA führt Garnier dagegen (noch) als „nicht unterschrieben“. Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://www.crueltyfreeinternational.org/approved-brands/listing/garnier/",
+   "https://www.crueltyfreekitty.com/brands/garnier/",
+   "https://crueltyfree.peta.org/company/garnier-loreal/"
+  ]
+ },
+ {
+  "brand": "L'Oréal Paris",
+  "aliases": [
+   "L'Oréal",
+   "L Oreal",
+   "Loreal Paris",
+   "L'Oréal Professionnel"
+  ],
+  "owner": "L'Oréal S.A.",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "L'Oréal testet laut PETA und Cruelty-Free Kitty (noch) an Tieren, soweit Behörden es verlangen, und verkauft in Festland-China. L'Oréal selbst gibt an, fertige Produkte seit 1989 nicht mehr zu testen – Behördentests sind davon nicht erfasst. Das EU-Tierversuchsverbot für Kosmetik (seit 2013) ist kein Zertifikat: REACH-Chemikalientests und Tests in Drittländern bleiben möglich.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/loreal-usa/",
+   "https://www.crueltyfreekitty.com/brands/loreal/",
+   "https://www.loreal.com/de-ch/switzerland/pages/commitments/for-our-products-ch/for-beauty-with-no-animal-testing-ch/"
+  ]
+ },
+ {
+  "brand": "Maybelline",
+  "aliases": [
+   "Maybelline New York"
+  ],
+  "owner": "L'Oréal S.A.",
+  "parent": "L'Oréal",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty erlaubt Maybelline Tests, wo gesetzlich vorgeschrieben, und wird in Festland-China verkauft.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/maybelline/"
+  ]
+ },
+ {
+  "brand": "Lancôme",
+  "aliases": [
+   "Lancome"
+  ],
+  "owner": "L'Oréal S.A.",
+  "parent": "L'Oréal",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty testet Lancôme, wo gesetzlich vorgeschrieben, und verkauft in Festland-China. PETA führt die Marke nicht.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/lancome/",
+   "https://crueltyfree.peta.org/search/lancome/"
+  ]
+ },
+ {
+  "brand": "Vichy",
+  "aliases": [
+   "Vichy Laboratoires"
+  ],
+  "owner": "L'Oréal S.A.",
+  "parent": "L'Oréal",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Vichy (L'Oréal) als Marke, die an Tieren testet bzw. testen lässt.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/vichy-loreal/"
+  ]
+ },
+ {
+  "brand": "Kiehl's",
+  "aliases": [
+   "Kiehls",
+   "Kiehl's Since 1851"
+  ],
+  "owner": "L'Oréal S.A.",
+  "parent": "L'Oréal",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Kiehl's (L'Oréal) als nicht tierversuchsfrei.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/kiehls-loreal/"
+  ]
+ },
+ {
+  "brand": "CeraVe",
+  "aliases": [],
+  "owner": "L'Oréal S.A.",
+  "parent": "L'Oréal",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty: Tests, wo gesetzlich vorgeschrieben; Verkauf in Festland-China.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/cerave/"
+  ]
+ },
+ {
+  "brand": "La Roche-Posay",
+  "aliases": [
+   "La Roche Posay",
+   "LRP"
+  ],
+  "owner": "L'Oréal S.A.",
+  "parent": "L'Oréal",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty: Tests, wo gesetzlich vorgeschrieben; Verkauf in Festland-China.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/la-roche-posay/"
+  ]
+ },
+ {
+  "brand": "NYX Professional Makeup",
+  "aliases": [
+   "NYX",
+   "NYX Cosmetics"
+  ],
+  "owner": "L'Oréal S.A.",
+  "parent": "L'Oréal",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/nyx/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "NYX ist PETA-zertifiziert und laut Cruelty-Free Kitty nie in den chinesischen Markt eingetreten. Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/nyx/"
+  ]
+ },
+ {
+  "brand": "Urban Decay",
+  "aliases": [],
+  "owner": "L'Oréal S.A.",
+  "parent": "L'Oréal",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/urban-decay/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Urban Decay ist PETA-zertifiziert und nicht in Festland-China erhältlich. Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/urban-decay/"
+  ]
+ },
+ {
+  "brand": "Aesop",
+  "aliases": [],
+  "owner": "L'Oréal",
+  "parent": "L'Oréal",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreeinternational.org/approved-brands/listing/aesop/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/aesop/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "alle Produkte",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Aesop ist Leaping-Bunny- und PETA-zertifiziert, gehört inzwischen aber zu L'Oréal (laut Cruelty-Free Kitty). Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen.",
+  "sources": [
+   "https://www.crueltyfreeinternational.org/approved-brands/listing/aesop/",
+   "https://www.crueltyfreekitty.com/brands/aesop/"
+  ]
+ },
+ {
+  "brand": "Sante",
+  "aliases": [
+   "Sante Naturkosmetik",
+   "Sante Family"
+  ],
+  "owner": "Logocos Naturkosmetik GmbH",
+  "parent": "CoBe Capital",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/search/sante/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Sante als tierversuchsfrei (Eintrag noch mit „L'Oréal“). L'Oréal hat Logocos (Sante, Logona, Heliotrop) laut LTO im März 2023 an den Investor CoBe Capital verkauft – der L'Oréal-Bezug ist damit veraltet.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/sante/",
+   "https://www.lto.de/recht/kanzleien-unternehmen/k/loreal-verkauf-naturkosmetik-logocos-sante-logona-heliotrop"
+  ]
+ },
+ {
+  "brand": "Logona",
+  "aliases": [
+   "Logona Naturkosmetik"
+  ],
+  "owner": "Logocos Naturkosmetik GmbH",
+  "parent": "CoBe Capital",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/logona-loreal/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Logona als tierversuchsfrei (Eintrag noch mit „L'Oréal“). Seit dem Verkauf von Logocos an CoBe Capital (März 2023) gehört Logona nicht mehr zu L'Oréal.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/logona-loreal/",
+   "https://www.lto.de/recht/kanzleien-unternehmen/k/loreal-verkauf-naturkosmetik-logocos-sante-logona-heliotrop"
+  ]
+ },
+ {
+  "brand": "Dove",
+  "aliases": [
+   "Dove Men+Care",
+   "Dove Men Care"
+  ],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/dove-unilever/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Dove ist PETA-zertifiziert und verkauft laut Cruelty-Free Kitty in China ohne Tierversuche. Unilever testet laut PETA nur noch „wo gesetzlich vorgeschrieben“ (Kategorie „Working for Regulatory Change“) und ist damit nicht tierversuchsfrei. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/dove-unilever/",
+   "https://www.crueltyfreekitty.com/brands/dove/",
+   "https://crueltyfree.peta.org/company/unilever/"
+  ]
+ },
+ {
+  "brand": "TRESemmé",
+  "aliases": [
+   "Tresemme"
+  ],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/tresemme-unilever/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "TRESemmé ist bei PETA als tierversuchsfrei gelistet. Unilever testet laut PETA nur noch „wo gesetzlich vorgeschrieben“ (Kategorie „Working for Regulatory Change“) und ist damit nicht tierversuchsfrei.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/tresemme-unilever/",
+   "https://crueltyfree.peta.org/company/unilever/"
+  ]
+ },
+ {
+  "brand": "Axe",
+  "aliases": [
+   "Lynx"
+  ],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/axe-unilever/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Axe ist bei PETA als tierversuchsfrei gelistet. Unilever testet laut PETA nur noch „wo gesetzlich vorgeschrieben“ (Kategorie „Working for Regulatory Change“) und ist damit nicht tierversuchsfrei.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/axe-unilever/",
+   "https://crueltyfree.peta.org/company/unilever/"
+  ]
+ },
+ {
+  "brand": "Love Beauty and Planet",
+  "aliases": [
+   "Love Beauty & Planet"
+  ],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/love-beauty-and-planet-unilever/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Love Beauty and Planet steht auf PETAs Liste tierversuchsfreier Marken. Unilever testet laut PETA nur noch „wo gesetzlich vorgeschrieben“ (Kategorie „Working for Regulatory Change“) und ist damit nicht tierversuchsfrei.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/love-beauty-and-planet-unilever/",
+   "https://maike.at/tierversuchsfreie-kosmetik-dm/"
+  ]
+ },
+ {
+  "brand": "Schmidt's",
+  "aliases": [
+   "Schmidts",
+   "Schmidt’s Naturals",
+   "Schmidt's Naturals"
+  ],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/schmidts/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/schmidts/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "alle Produkte",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Schmidt's ist laut Cruelty-Free Kitty Leaping-Bunny- und PETA-zertifiziert und vollständig vegan. Unilever testet laut PETA nur noch „wo gesetzlich vorgeschrieben“ (Kategorie „Working for Regulatory Change“) und ist damit nicht tierversuchsfrei.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/schmidts/"
+  ]
+ },
+ {
+  "brand": "Seventh Generation",
+  "aliases": [],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/seventh-generation-unilever/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Seventh Generation ist bei PETA als tierversuchsfrei gelistet. Unilever testet laut PETA nur noch „wo gesetzlich vorgeschrieben“ (Kategorie „Working for Regulatory Change“) und ist damit nicht tierversuchsfrei.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/seventh-generation-unilever/"
+  ]
+ },
+ {
+  "brand": "Paula's Choice",
+  "aliases": [
+   "Paulas Choice"
+  ],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/paulas-choice/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/paulas-choice/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty Leaping-Bunny- und PETA-zertifiziert; dieselbe Seite nennt die Marke widersprüchlich auch „Grauzone“. Gehört zu Unilever. Unilever testet laut PETA nur noch „wo gesetzlich vorgeschrieben“ (Kategorie „Working for Regulatory Change“) und ist damit nicht tierversuchsfrei.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/paulas-choice/"
+  ]
+ },
+ {
+  "brand": "Simple",
+  "aliases": [
+   "Simple Skincare"
+  ],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "unklar",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/simple/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Cruelty-Free Kitty nennt Simple PETA-zertifiziert, widerspricht sich aber beim China-Verkauf und beim Gesamturteil – daher unklar.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/simple/"
+  ]
+ },
+ {
+  "brand": "Vaseline",
+  "aliases": [],
+  "owner": "Unilever",
+  "parent": "Unilever",
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Vaseline hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/vaseline-unilever/"
+  ]
+ },
+ {
+  "brand": "St. Ives",
+  "aliases": [
+   "St Ives",
+   "Saint Ives"
+  ],
+  "owner": "Evermark",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt St. Ives unter dem neuen Eigentümer Evermark (früher Unilever) als „nicht unterschrieben“.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/st-ives/"
+  ]
+ },
+ {
+  "brand": "Herbal Essences",
+  "aliases": [],
+  "owner": "Procter & Gamble",
+  "parent": "Procter & Gamble",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/herbal-essences/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Herbal Essences ist PETA-zertifiziert und wird laut Cruelty-Free Kitty in China ohne Tierversuche verkauft (CFK widerspricht sich dazu teils selbst). Procter & Gamble wird von PETA als „testet“ geführt und testet laut eigener Aussage, wo gesetzlich vorgeschrieben. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/herbal-essences/",
+   "https://www.crueltyfreekitty.com/brands/herbal-essences/",
+   "https://crueltyfree.peta.org/company/procter-gamble/"
+  ]
+ },
+ {
+  "brand": "Aussie",
+  "aliases": [],
+  "owner": "Procter & Gamble",
+  "parent": "Procter & Gamble",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/aussie-procter-gamble/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Aussie ist PETA-zertifiziert. Procter & Gamble wird von PETA als „testet“ geführt und testet laut eigener Aussage, wo gesetzlich vorgeschrieben. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/aussie-procter-gamble/",
+   "https://www.crueltyfreekitty.com/brands/aussie/",
+   "https://crueltyfree.peta.org/company/procter-gamble/"
+  ]
+ },
+ {
+  "brand": "Pantene",
+  "aliases": [
+   "Pantene Pro-V"
+  ],
+  "owner": "Procter & Gamble",
+  "parent": "Procter & Gamble",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Pantene als nicht tierversuchsfrei; laut Cruelty-Free Kitty Verkauf in Festland-China.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/pantene-procter-gamble/",
+   "https://www.crueltyfreekitty.com/brands/pantene/"
+  ]
+ },
+ {
+  "brand": "Head & Shoulders",
+  "aliases": [
+   "Head and Shoulders",
+   "Head&Shoulders"
+  ],
+  "owner": "Procter & Gamble",
+  "parent": "Procter & Gamble",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Head & Shoulders (P&G) als nicht tierversuchsfrei.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/head-shoulders-procter-gamble/"
+  ]
+ },
+ {
+  "brand": "Olaz",
+  "aliases": [
+   "Olay"
+  ],
+  "owner": "Procter & Gamble",
+  "parent": "Procter & Gamble",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Olay/Olaz (P&G) als nicht tierversuchsfrei.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/olay-procter-gamble/"
+  ]
+ },
+ {
+  "brand": "Gillette",
+  "aliases": [
+   "Gillette Venus"
+  ],
+  "owner": "Procter & Gamble",
+  "parent": "Procter & Gamble",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Gillette (P&G) als nicht tierversuchsfrei.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/gillette-coprocter-gamble/"
+  ]
+ },
+ {
+  "brand": "Febreze",
+  "aliases": [],
+  "owner": "Procter & Gamble",
+  "parent": "Procter & Gamble",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Laut Cruelty-Free Kitty testet Febreze bzw. lässt testen (Quelle teils älter).",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/febreze/"
+  ]
+ },
+ {
+  "brand": "Schwarzkopf",
+  "aliases": [
+   "Schwarzkopf Professional"
+  ],
+  "owner": "Henkel AG & Co. KGaA",
+  "parent": "Henkel",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Schwarzkopf (Henkel) als testend. Henkel bestätigt, dass China bestimmte Kosmetik aus dem Sortiment an Tieren testet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/schwarzkopf-henkel/",
+   "https://www.henkel.com/brands-and-businesses/consumer-brands/animal-testing-cosmetic-products"
+  ]
+ },
+ {
+  "brand": "Gliss",
+  "aliases": [
+   "Gliss Kur",
+   "GLISS"
+  ],
+  "owner": "Henkel AG & Co. KGaA",
+  "parent": "Henkel",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Gliss läuft unter Schwarzkopf/Henkel (schwarzkopf.de); PETA führt Schwarzkopf (Henkel) als testend.",
+  "sources": [
+   "https://www.schwarzkopf.de/",
+   "https://crueltyfree.peta.org/company/schwarzkopf-henkel/",
+   "https://www.henkel.com/brands-and-businesses/consumer-brands/animal-testing-cosmetic-products"
+  ]
+ },
+ {
+  "brand": "Taft",
+  "aliases": [
+   "taft"
+  ],
+  "owner": "Henkel AG & Co. KGaA",
+  "parent": "Henkel",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Taft läuft unter Schwarzkopf/Henkel (schwarzkopf.de); PETA führt Schwarzkopf (Henkel) als testend.",
+  "sources": [
+   "https://www.schwarzkopf.de/",
+   "https://crueltyfree.peta.org/company/schwarzkopf-henkel/",
+   "https://www.henkel.com/brands-and-businesses/consumer-brands/animal-testing-cosmetic-products"
+  ]
+ },
+ {
+  "brand": "Syoss",
+  "aliases": [],
+  "owner": "Henkel AG & Co. KGaA",
+  "parent": "Henkel",
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Syoss (Henkel/Schwarzkopf) hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“). Mutterkonzern Henkel wird von PETA als testend geführt (siehe Schwarzkopf).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/syoss/"
+  ]
+ },
+ {
+  "brand": "Persil",
+  "aliases": [],
+  "owner": "Henkel AG & Co. KGaA",
+  "parent": "Henkel",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Laut Cruelty-Free Kitty Tests, wo gesetzlich vorgeschrieben, und Verkauf in Festland-China. Henkel (Betreiber von persil.de) beauftragt Tests für Wasch- und Reinigungsmittel nur, wo Gesetze wie REACH sie verlangen. Das EU-Tierversuchsverbot für Kosmetik (seit 2013) ist kein Zertifikat: REACH-Chemikalientests und Tests in Drittländern bleiben möglich.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/persil/",
+   "https://www.persil.de/",
+   "https://www.henkel.com/brands-and-businesses/laundry-and-home-care/animal-testing"
+  ]
+ },
+ {
+  "brand": "Nivea",
+  "aliases": [
+   "NIVEA",
+   "Nivea Men",
+   "Nivea Sun"
+  ],
+  "owner": "Beiersdorf AG",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA und Cruelty-Free Kitty führen Nivea als nicht tierversuchsfrei. Beiersdorf lässt laut eigener Aussage nur testen, wo Gesetze es verlangen (z. B. Sonnenschutz in China); PETA führt Beiersdorf als „testet“.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/nivea-beiersdorf/",
+   "https://www.crueltyfreekitty.com/brands/nivea/",
+   "https://beiersdorf.com/about-us/research/research-for-alternatives-to-animal-testing"
+  ]
+ },
+ {
+  "brand": "Eucerin",
+  "aliases": [],
+  "owner": "Beiersdorf AG",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty testen Dritte (oft in Festland-China) Eucerin-Endprodukte. Beiersdorf lässt laut eigener Aussage nur testen, wo Gesetze es verlangen (z. B. Sonnenschutz in China); PETA führt Beiersdorf als „testet“.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/eucerin/",
+   "https://www.beiersdorf.de/marken",
+   "https://beiersdorf.com/about-us/research/research-for-alternatives-to-animal-testing"
+  ]
+ },
+ {
+  "brand": "Labello",
+  "aliases": [
+   "NIVEA Lip",
+   "Liposan"
+  ],
+  "owner": "Beiersdorf AG",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Beiersdorf-Marke (beiersdorf.de/marken); keine eigene Zertifizierung gefunden. Beiersdorf lässt laut eigener Aussage nur testen, wo Gesetze es verlangen (z. B. Sonnenschutz in China); PETA führt Beiersdorf als „testet“.",
+  "sources": [
+   "https://www.beiersdorf.de/marken",
+   "https://crueltyfree.peta.org/company/beiersdorf/",
+   "https://beiersdorf.com/about-us/research/research-for-alternatives-to-animal-testing"
+  ]
+ },
+ {
+  "brand": "Florena",
+  "aliases": [
+   "Florena Fermented Skincare"
+  ],
+  "owner": "Beiersdorf AG",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Regionale Beiersdorf-Marke; bei PETA nicht separat gelistet. Beiersdorf lässt laut eigener Aussage nur testen, wo Gesetze es verlangen (z. B. Sonnenschutz in China); PETA führt Beiersdorf als „testet“.",
+  "sources": [
+   "https://www.beiersdorf.de/marken",
+   "https://crueltyfree.peta.org/company/beiersdorf/",
+   "https://beiersdorf.com/about-us/research/research-for-alternatives-to-animal-testing"
+  ]
+ },
+ {
+  "brand": "8x4",
+  "aliases": [
+   "8X4"
+  ],
+  "owner": "Beiersdorf AG",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Beiersdorf-Marke; bei PETA nicht separat gelistet. Beiersdorf lässt laut eigener Aussage nur testen, wo Gesetze es verlangen (z. B. Sonnenschutz in China); PETA führt Beiersdorf als „testet“.",
+  "sources": [
+   "https://www.beiersdorf.de/marken",
+   "https://crueltyfree.peta.org/company/beiersdorf/",
+   "https://beiersdorf.com/about-us/research/research-for-alternatives-to-animal-testing"
+  ]
+ },
+ {
+  "brand": "La Prairie",
+  "aliases": [],
+  "owner": "Beiersdorf AG",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Beiersdorf-Marke; bei PETA nicht separat gelistet. Beiersdorf lässt laut eigener Aussage nur testen, wo Gesetze es verlangen (z. B. Sonnenschutz in China); PETA führt Beiersdorf als „testet“.",
+  "sources": [
+   "https://www.beiersdorf.de/marken",
+   "https://crueltyfree.peta.org/company/beiersdorf/",
+   "https://beiersdorf.com/about-us/research/research-for-alternatives-to-animal-testing"
+  ]
+ },
+ {
+  "brand": "Clinique",
+  "aliases": [],
+  "owner": "The Estée Lauder Companies",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA und Cruelty-Free Kitty führen Clinique als testend; Verkauf in Festland-China.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/clinique-estee-lauder/",
+   "https://www.crueltyfreekitty.com/brands/clinique/"
+  ]
+ },
+ {
+  "brand": "MAC Cosmetics",
+  "aliases": [
+   "M.A.C",
+   "MAC",
+   "M·A·C"
+  ],
+  "owner": "The Estée Lauder Companies",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt M.A.C. (Estée Lauder) als testend.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/mac-cosmetics-estee-lauder/"
+  ]
+ },
+ {
+  "brand": "Too Faced",
+  "aliases": [
+   "Too Faced Cosmetics"
+  ],
+  "owner": "The Estée Lauder Companies",
+  "parent": "Estée Lauder",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/too-faced-cosmetics-estee-lauder/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Too Faced ist PETA-zertifiziert, gehört aber zu Estée Lauder (u. a. Clinique und MAC testen laut PETA). Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/too-faced-cosmetics-estee-lauder/",
+   "https://crueltyfree.peta.org/company/clinique-estee-lauder/"
+  ]
+ },
+ {
+  "brand": "Aveda",
+  "aliases": [],
+  "owner": "The Estée Lauder Companies",
+  "parent": "Estée Lauder",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreeinternational.org/approved-brands/listing/aveda/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/aveda/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "alle Produkte",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Aveda ist Leaping-Bunny- und PETA-zertifiziert, gehört aber zu Estée Lauder. Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen.",
+  "sources": [
+   "https://www.crueltyfreeinternational.org/approved-brands/listing/aveda/",
+   "https://www.crueltyfreekitty.com/brands/aveda/"
+  ]
+ },
+ {
+  "brand": "The Ordinary",
+  "aliases": [],
+  "owner": "The Estée Lauder Companies",
+  "parent": "Estée Lauder",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/the-ordinary/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "alle Produkte",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "The Ordinary ist laut Cruelty-Free Kitty PETA-zertifiziert und vegan; in China wird ohne Tierversuche verkauft. Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/the-ordinary/"
+  ]
+ },
+ {
+  "brand": "Colgate",
+  "aliases": [],
+  "owner": "Colgate-Palmolive",
+  "parent": "Colgate-Palmolive",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty testet Colgate bzw. lässt testen; PETA führt Colgate-Palmolive als „tests only when required by law“.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/colgate/",
+   "https://crueltyfree.peta.org/company/colgate-palmolive-co/"
+  ]
+ },
+ {
+  "brand": "Palmolive",
+  "aliases": [],
+  "owner": "Colgate-Palmolive",
+  "parent": "Colgate-Palmolive",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik",
+   "haushalt"
+  ],
+  "note": "Laut Cruelty-Free Kitty finden Tests in Auftragslaboren statt, wenn Behörden sie verlangen (Quelle älter).",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/palmolive/",
+   "https://crueltyfree.peta.org/company/colgate-palmolive-co/"
+  ]
+ },
+ {
+  "brand": "Neutrogena",
+  "aliases": [],
+  "owner": "Johnson & Johnson",
+  "parent": "Johnson & Johnson",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty Tests, wo gesetzlich vorgeschrieben, und Verkauf in Festland-China.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/neutrogena/",
+   "https://crueltyfree.peta.org/company/johnson-johnson/"
+  ]
+ },
+ {
+  "brand": "Listerine",
+  "aliases": [],
+  "owner": "Johnson & Johnson",
+  "parent": "Johnson & Johnson",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Listerine (Johnson & Johnson) als testend.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/listerine-johnson-johnson/"
+  ]
+ },
+ {
+  "brand": "Finish",
+  "aliases": [],
+  "owner": "Reckitt Benckiser",
+  "parent": "Reckitt",
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": true,
+  "chinaMainland": "unklar",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Laut Cruelty-Free Kitty testet Finish; PETA führt Reckitt Benckiser als testend.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/finish/",
+   "https://crueltyfree.peta.org/company/reckitt-benckiser/"
+  ]
+ },
+ {
+  "brand": "Max Factor",
+  "aliases": [],
+  "owner": "Coty",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Max Factor (Coty) als testend.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/max-factor-coty/"
+  ]
+ },
+ {
+  "brand": "Wella",
+  "aliases": [
+   "Wella Professionals"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Wella (dort noch „Coty“) als testend.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/wella-coty/"
+  ]
+ },
+ {
+  "brand": "Rimmel",
+  "aliases": [
+   "Rimmel London"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Rimmel hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/rimmel/"
+  ]
+ },
+ {
+  "brand": "Revlon",
+  "aliases": [],
+  "owner": "Revlon",
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "PETA führt Revlon als testend.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/revlon/"
+  ]
+ },
+ {
+  "brand": "Yves Rocher",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "nicht-cruelty-free",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Cruelty-Free Kitty führt Yves Rocher als testend; die Seite stammt von 2021 – Status bitte selbst prüfen.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/yves-rocher/"
+  ]
+ },
+ {
+  "brand": "Ecover",
+  "aliases": [],
+  "owner": "S.C. Johnson",
+  "parent": "S.C. Johnson",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/ecover/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "alle Produkte",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Ecover ist laut Cruelty-Free Kitty Leaping-Bunny-zertifiziert und vegan, gehört aber zu S.C. Johnson, das nicht tierversuchsfrei ist. Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/ecover/"
+  ]
+ },
+ {
+  "brand": "Method",
+  "aliases": [
+   "method"
+  ],
+  "owner": "S.C. Johnson",
+  "parent": "S.C. Johnson",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/method/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/method/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "alle Produkte",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Method ist Leaping-Bunny- und PETA-zertifiziert und vegan, gehört aber zu S.C. Johnson. Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/method/"
+  ]
+ },
+ {
+  "brand": "Mrs. Meyer's Clean Day",
+  "aliases": [
+   "Mrs Meyers",
+   "Mrs. Meyer's"
+  ],
+  "owner": "The Caldrea Company",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/mrs-meyers-clean-day-the-caldrea-company/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/mrs-meyers-clean-day-the-caldrea-company/"
+  ]
+ },
+ {
+  "brand": "Burt's Bees",
+  "aliases": [
+   "Burts Bees"
+  ],
+  "owner": "Clorox",
+  "parent": "Clorox",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/burts-bees/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/burts-bees/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": true,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Leaping-Bunny- und PETA-zertifiziert, gehört aber zu Clorox (nicht tierversuchsfrei). Enthält oft Bienenwachs. Achtung: Der Mutterkonzern ist selbst nicht tierversuchsfrei – wer das Geld nicht an solche Konzerne geben möchte, sollte das berücksichtigen.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/burts-bees/"
+  ]
+ },
+ {
+  "brand": "essence",
+  "aliases": [
+   "essence cosmetics"
+  ],
+  "owner": "cosnova GmbH",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/essence/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "essence ist bei PETA gelistet; Mutter cosnova testet laut Cruelty-Free Kitty nicht. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/essence/",
+   "https://www.crueltyfreekitty.com/brands/essence/"
+  ]
+ },
+ {
+  "brand": "Catrice",
+  "aliases": [
+   "Catrice Cosmetics"
+  ],
+  "owner": "cosnova GmbH",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/catrice/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Catrice ist bei PETA gelistet und nicht in Festland-China erhältlich. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/catrice/",
+   "https://www.crueltyfreekitty.com/brands/catrice/"
+  ]
+ },
+ {
+  "brand": "e.l.f.",
+  "aliases": [
+   "elf",
+   "e.l.f. Cosmetics",
+   "elf Cosmetics",
+   "e.l.f. Skin"
+  ],
+  "owner": "e.l.f. Beauty",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/elf/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/elf/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "alle Produkte",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "e.l.f. ist Leaping-Bunny- und PETA-zertifiziert und vollständig vegan.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/elf/"
+  ]
+ },
+ {
+  "brand": "KIKO Milano",
+  "aliases": [
+   "Kiko"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Hersteller-Angabe",
+    "url": "https://www.crueltyfreekitty.com/brands/kiko/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty tierversuchsfrei (auch China geprüft), aber ohne Siegel; PETA führt KIKO als „nicht unterschrieben“.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/kiko/",
+   "https://crueltyfree.peta.org/company/kiko-milano/"
+  ]
+ },
+ {
+  "brand": "Rituals",
+  "aliases": [
+   "Rituals Cosmetics"
+  ],
+  "owner": "Rituals Cosmetics",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik",
+   "haushalt"
+  ],
+  "note": "Cruelty-Free Kitty stuft Rituals als tierversuchsfrei ein, widerspricht sich aber zum China-Verkauf; PETA führt Rituals als „nicht unterschrieben“.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/rituals/",
+   "https://crueltyfree.peta.org/company/rituals-cosmetics/"
+  ]
+ },
+ {
+  "brand": "wet n wild",
+  "aliases": [
+   "Wet n Wild",
+   "wetnwild"
+  ],
+  "owner": "Markwins",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/wet-n-wild-markwins/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/wet-n-wild-markwins/"
+  ]
+ },
+ {
+  "brand": "Tarte",
+  "aliases": [
+   "tarte cosmetics"
+  ],
+  "owner": "Kosé",
+  "parent": "Kosé",
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/tarte-cosmetics-kose/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet (Eigentümer laut PETA: Kosé).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/tarte-cosmetics-kose/"
+  ]
+ },
+ {
+  "brand": "Rare Beauty",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/cosmetic-ventures/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/cosmetic-ventures/"
+  ]
+ },
+ {
+  "brand": "Physicians Formula",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/physicians-formula/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/physicians-formula/"
+  ]
+ },
+ {
+  "brand": "Milani",
+  "aliases": [
+   "Milani Cosmetics"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/milani-cosmetics/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/milani-cosmetics/"
+  ]
+ },
+ {
+  "brand": "Real Techniques",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/real-techniques/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Pinsel-/Schwamm-Marke, bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/real-techniques/"
+  ]
+ },
+ {
+  "brand": "EcoTools",
+  "aliases": [
+   "Eco Tools"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/ecotools/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/ecotools/"
+  ]
+ },
+ {
+  "brand": "Fenty Beauty",
+  "aliases": [
+   "Fenty"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Fenty Beauty hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/fenty-beauty/"
+  ]
+ },
+ {
+  "brand": "Benefit",
+  "aliases": [
+   "Benefit Cosmetics"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Benefit hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/benefit-cosmetics/"
+  ]
+ },
+ {
+  "brand": "Charlotte Tilbury",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/charlotte-tilbury/"
+  ]
+ },
+ {
+  "brand": "Huda Beauty",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/huda-beauty/"
+  ]
+ },
+ {
+  "brand": "Manhattan",
+  "aliases": [
+   "Manhattan Cosmetics"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Weder bei PETA gefunden noch anderweitig in dieser Prüfung belegt.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/manhattan/"
+  ]
+ },
+ {
+  "brand": "Lush",
+  "aliases": [
+   "LUSH",
+   "Lush Cosmetics",
+   "LUSH Fresh Handmade Cosmetics"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/lush/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Lush ist PETA-zertifiziert und nicht in Festland-China im Handel; viele, aber nicht alle Produkte sind vegan.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/lush/"
+  ]
+ },
+ {
+  "brand": "The Body Shop",
+  "aliases": [
+   "Body Shop",
+   "TBS"
+  ],
+  "owner": "Auréa Group",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/the-body-shop/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/the-body-shop/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Leaping-Bunny- und PETA-zertifiziert. Eigentümer laut Cruelty-Free Kitty (Stand 08/2026): Auréa Group – nach mehreren Eigentümerwechseln Status regelmäßig prüfen. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/the-body-shop/"
+  ]
+ },
+ {
+  "brand": "Lavera",
+  "aliases": [
+   "lavera Naturkosmetik",
+   "Laverana"
+  ],
+  "owner": "Laverana GmbH",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/lavera-naturkosmetik-2/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "lavera ist bei PETA gelistet. Laut Öko-Test stoppte Laverana 2013 die Lieferung nach China wegen der Registrierungsvorschriften. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/lavera-naturkosmetik-2/",
+   "https://www.crueltyfreekitty.com/brands/lavera/",
+   "https://www.oekotest.de/kosmetik-wellness/Ratgeber-Kosmetik-mit-Tierversuchen_108364_1.html"
+  ]
+ },
+ {
+  "brand": "Dr. Hauschka",
+  "aliases": [
+   "Dr Hauschka",
+   "Dr.Hauschka"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/dr-hauschka/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty PETA-zertifiziert und nicht in China im Handel. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/dr-hauschka/"
+  ]
+ },
+ {
+  "brand": "Weleda",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Hersteller-Angabe",
+    "url": "https://www.weleda.nl/footer/juridisch/diervriendelijk",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "NATRUE",
+    "url": "https://www.weleda.nl/footer/juridisch/diervriendelijk",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Weleda erklärt, weder selbst noch über Dritte an Tieren zu testen (NATRUE-zertifiziert), ist aber nicht beim Leaping Bunny (HCS) gelistet; PETA: nicht unterschrieben. In China nur Seifen/Mundpflege, die ohne Tierversuch registrierbar sind.",
+  "sources": [
+   "https://www.weleda.nl/footer/juridisch/diervriendelijk",
+   "https://www.crueltyfreekitty.com/brands/weleda/",
+   "https://crueltyfree.peta.org/company/weleda-inc/"
+  ]
+ },
+ {
+  "brand": "Benecos",
+  "aliases": [
+   "benecos"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/benecos/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty PETA-zertifiziert. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/benecos/"
+  ]
+ },
+ {
+  "brand": "i+m Naturkosmetik",
+  "aliases": [
+   "i+m",
+   "i+m Naturkosmetik Berlin",
+   "i und m"
+  ],
+  "owner": "i+m Naturkosmetik Berlin GmbH",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/im-naturkosmetik-berlin-gmbh/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet; eine Sekundärquelle nennt zusätzlich Leaping Bunny (hier nicht direkt geprüft).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/im-naturkosmetik-berlin-gmbh/",
+   "https://maike.at/tierversuchsfreie-kosmetik-dm/"
+  ]
+ },
+ {
+  "brand": "Bioturm",
+  "aliases": [
+   "BIOTURM"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/bioturm/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/bioturm/"
+  ]
+ },
+ {
+  "brand": "Annemarie Börlind",
+  "aliases": [
+   "Börlind",
+   "Annemarie Borlind",
+   "ANNEMARIE BÖRLIND"
+  ],
+  "owner": "Börlind",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/annemarie-borlind-borlind/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/annemarie-borlind-borlind/"
+  ]
+ },
+ {
+  "brand": "Primavera",
+  "aliases": [
+   "Primavera Life"
+  ],
+  "owner": "Primavera Life",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/primavera-life/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als „Primavera Life“ (primaveralife.com) tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/primavera-life/"
+  ]
+ },
+ {
+  "brand": "Speick",
+  "aliases": [
+   "Speick Naturkosmetik"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Hersteller-Angabe",
+    "url": "https://www.speick.de/en/sustainability/certifications.html",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "COSMOS",
+    "url": "https://www.speick.de/en/sustainability/certifications.html",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Speick erklärt, seit 1928 keine Tierversuche durchgeführt oder beauftragt zu haben und nicht in Länder mit Testpflicht zu exportieren; kein Leaping-Bunny-/PETA-Siegel (PETA: nicht gelistet). Ca. 90 % vegan.",
+  "sources": [
+   "https://www.speick.de/en/sustainability/certifications.html",
+   "https://crueltyfree.peta.org/search/speick/"
+  ]
+ },
+ {
+  "brand": "Kneipp",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Nur eine Firmenaussage laut Sekundärquelle; bei PETA nicht gelistet, kein Siegel gefunden.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/kneipp/",
+   "https://maike.at/tierversuchsfreie-kosmetik-dm/"
+  ]
+ },
+ {
+  "brand": "HEJ Organic",
+  "aliases": [
+   "Hej Organic"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/hej-organic/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/hej-organic/"
+  ]
+ },
+ {
+  "brand": "Greendoor",
+  "aliases": [
+   "greendoor Naturkosmetik"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/greendoor/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/greendoor/"
+  ]
+ },
+ {
+  "brand": "ZAO",
+  "aliases": [
+   "ZAO Essence of Nature",
+   "ZAO Make-up"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/zao-essence-of-nature/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als „ZAO Essence of Nature“ tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/zao-essence-of-nature/"
+  ]
+ },
+ {
+  "brand": "Dr. Bronner's",
+  "aliases": [
+   "Dr Bronners",
+   "Dr. Bronner",
+   "Dr. Bronner's Magic Soaps"
+  ],
+  "owner": "Dr. Bronner's Magic Soaps",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/dr-bronners-magic-soaps/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik",
+   "haushalt"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/dr-bronners-magic-soaps/"
+  ]
+ },
+ {
+  "brand": "Hydrophil",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/hydrophil/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/hydrophil/"
+  ]
+ },
+ {
+  "brand": "happybrush",
+  "aliases": [
+   "happy brush"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/happybrush/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/happybrush/"
+  ]
+ },
+ {
+  "brand": "eos",
+  "aliases": [
+   "EOS",
+   "Evolution of Smooth"
+  ],
+  "owner": "EOS Products",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/eos-products/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/eos-products/"
+  ]
+ },
+ {
+  "brand": "Attitude",
+  "aliases": [
+   "ATTITUDE"
+  ],
+  "owner": "Bio-Spectra",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/attitude-bio-spectra/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik",
+   "haushalt"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/attitude-bio-spectra/",
+   "https://www.crueltyfreekitty.com/list-of-cruelty-free-brands/"
+  ]
+ },
+ {
+  "brand": "Faith in Nature",
+  "aliases": [],
+  "owner": "Faith Products Ltd",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/faith-products-ltd/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA (als Faith Products Ltd) tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/faith-products-ltd/"
+  ]
+ },
+ {
+  "brand": "Sukin",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/sukin/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "Choose Cruelty Free",
+    "url": "https://www.crueltyfreekitty.com/brands/sukin/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "alle Produkte",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty Leaping-Bunny- und Choose-Cruelty-Free-zertifiziert, vegan (Seite von 2023).",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/sukin/"
+  ]
+ },
+ {
+  "brand": "Yes To",
+  "aliases": [
+   "YesTo"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/yes-to/",
+    "checked": "2026-12-13"
+   },
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://www.crueltyfreekitty.com/brands/yes-to/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty Leaping-Bunny- und PETA-zertifiziert. Tierversuchsfrei heißt nicht vegan: Einzelne Produkte können tierische Inhaltsstoffe enthalten.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/yes-to/"
+  ]
+ },
+ {
+  "brand": "The INKEY List",
+  "aliases": [
+   "INKEY List",
+   "Inkey"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreekitty.com/brands/the-inkey-list/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "kein Verkauf",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Cruelty-Free Kitty Leaping-Bunny-zertifiziert; Unilever Ventures ist nur Investor, keine Mutter.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/the-inkey-list/"
+  ]
+ },
+ {
+  "brand": "Avon",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.crueltyfreeinternational.org/approved-brands/listing/avon/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Avon ist bei Cruelty Free International gelistet; ob alle Linien abgedeckt sind, sagt der Eintrag nicht.",
+  "sources": [
+   "https://www.crueltyfreeinternational.org/approved-brands/listing/avon/"
+  ]
+ },
+ {
+  "brand": "Bulldog",
+  "aliases": [
+   "Bulldog Skincare",
+   "Bulldog Skincare for Men"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Hat PETAs Erklärung nicht unterschrieben; eine Sekundärquelle nennt nur eine Firmenaussage.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/bulldog-skincare-for-men/"
+  ]
+ },
+ {
+  "brand": "Bioderma",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "nein",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Nicht bei PETA unterschrieben; Cruelty-Free Kitty führt Bioderma unter „Brands to Avoid“.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/bioderma/",
+   "https://www.crueltyfreekitty.com/list-of-cruelty-free-brands/"
+  ]
+ },
+ {
+  "brand": "Avène",
+  "aliases": [
+   "Avene",
+   "Eau Thermale Avène"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/avene/"
+  ]
+ },
+ {
+  "brand": "Mustela",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/mustela-inc/"
+  ]
+ },
+ {
+  "brand": "Ziaja",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/ziaja/"
+  ]
+ },
+ {
+  "brand": "Cetaphil",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/cetaphil/"
+  ]
+ },
+ {
+  "brand": "Babor",
+  "aliases": [
+   "Dr. Babor",
+   "BABOR"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Hat PETAs Erklärung nicht unterschrieben („may not be cruelty-free“).",
+  "sources": [
+   "https://crueltyfree.peta.org/company/dr-babor/"
+  ]
+ },
+ {
+  "brand": "Sebamed",
+  "aliases": [
+   "sebamed"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA nicht gefunden; kein Siegel belegt.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/sebamed/"
+  ]
+ },
+ {
+  "brand": "Jean&Len",
+  "aliases": [
+   "Jean & Len",
+   "Jean und Len"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA nicht gefunden; kein Siegel belegt.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/jean+len/"
+  ]
+ },
+ {
+  "brand": "Balea",
+  "aliases": [
+   "Balea MEN",
+   "Balea Professional"
+  ],
+  "owner": "dm-drogerie markt",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "dm-Eigenmarke ohne Siegel. Cruelty-Free Kitty: Grauzone (Zulieferer-Tests nicht bestätigt); PETA: nicht unterschrieben. Seit 12/2025 verkauft dm Balea, alverde und Dontodent über Cross-Border-E-Commerce (Tmall u. a.) in China – dafür sind keine Pflicht-Tierversuche nötig, dm äußert sich dazu aber nicht. Das EU-Tierversuchsverbot für Kosmetik (seit 2013) ist kein Zertifikat: REACH-Chemikalientests und Tests in Drittländern bleiben möglich.",
+  "sources": [
+   "https://www.crueltyfreekitty.com/brands/balea-2/",
+   "https://crueltyfree.peta.org/company/balea/",
+   "https://newsroom.dm.de/news/balea-alverde-naturkosmetik-dontodent-dm-markenprodukte-sind-wieder-in-china-erhaeltlich-504462.pdf"
+  ]
+ },
+ {
+  "brand": "alverde",
+  "aliases": [
+   "alverde NATURKOSMETIK",
+   "Alverde Naturkosmetik"
+  ],
+  "owner": "dm-drogerie markt",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "dm-Naturkosmetik-Eigenmarke ohne Tierversuchs-Siegel; bei PETA nicht gefunden. Laut Sekundärquelle bestätigte die Marke ihren Verzicht nicht schriftlich gegenüber PETA. Seit 12/2025 verkauft dm Balea, alverde und Dontodent über Cross-Border-E-Commerce (Tmall u. a.) in China – dafür sind keine Pflicht-Tierversuche nötig, dm äußert sich dazu aber nicht.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/alverde/",
+   "https://maike.at/tierversuchsfreie-kosmetik-dm/",
+   "https://newsroom.dm.de/news/balea-alverde-naturkosmetik-dontodent-dm-markenprodukte-sind-wieder-in-china-erhaeltlich-504462.pdf"
+  ]
+ },
+ {
+  "brand": "ebelin",
+  "aliases": [],
+  "owner": "dm-drogerie markt",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "dm-Eigenmarke (Accessoires/Pflege); kein Siegel, bei PETA nicht gefunden.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/ebelin/",
+   "https://maike.at/tierversuchsfreie-kosmetik-dm/"
+  ]
+ },
+ {
+  "brand": "trend IT UP",
+  "aliases": [
+   "trend it up"
+  ],
+  "owner": "dm-drogerie markt",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "dm-Make-up-Eigenmarke; kein Siegel, bei PETA nicht gefunden.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/trend+it+up/"
+  ]
+ },
+ {
+  "brand": "Dontodent",
+  "aliases": [],
+  "owner": "dm-drogerie markt",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "Verkauf (Ausnahme seit 2021 möglich)",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "dm-Zahnpflege-Eigenmarke ohne Tierversuchs-Siegel. Seit 12/2025 verkauft dm Balea, alverde und Dontodent über Cross-Border-E-Commerce (Tmall u. a.) in China – dafür sind keine Pflicht-Tierversuche nötig, dm äußert sich dazu aber nicht.",
+  "sources": [
+   "https://newsroom.dm.de/news/balea-alverde-naturkosmetik-dontodent-dm-markenprodukte-sind-wieder-in-china-erhaeltlich-504462.pdf"
+  ]
+ },
+ {
+  "brand": "Isana",
+  "aliases": [
+   "ISANA"
+  ],
+  "owner": "Rossmann",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Rossmann-Eigenmarke ohne Tierversuchs-Siegel (Leaping Bunny/PETA). Auf rossmann.de fanden wir nur den allgemeinen Hinweis auf das EU-Tierversuchsverbot (2013), keine eigene Erklärung zu Lieferanten oder Drittländern; die Aussage „Rossmann beauftragt keine Tierversuche“ stammt nur aus Sekundärquellen. Das EU-Verbot ist kein Zertifikat: REACH-Chemikalientests und Tests für Drittländer bleiben möglich.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/isana/",
+   "https://www.rossmann.de/de/fp/m/fp_kosmetik-vegan",
+   "https://www.kuechenfibel.de/faq/welche-rossmann-marken-sind-tierversuchsfrei"
+  ]
+ },
+ {
+  "brand": "Alterra",
+  "aliases": [
+   "Alterra Naturkosmetik",
+   "alterra NATURKOSMETIK"
+  ],
+  "owner": "Rossmann",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://tierversuchsfrei.peta-approved.de/wp-content/uploads/firmen-die-nicht-an-tieren-testen.pdf",
+    "checked": "2026-12-14"
+   }
+  ],
+  "vegan": "teilweise",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Steht als „Alterra Naturkosmetik“ in PETA Deutschlands Liste „Firmen, die nicht an Tieren testen“ (Stand 11.02.2025); in der internationalen PETA-Suche nicht gefunden. Rossmann selbst nennt auf rossmann.de nur das EU-Tierversuchsverbot. Zertifizierte Naturkosmetik; nicht jedes Produkt ist vegan.",
+  "sources": [
+   "https://tierversuchsfrei.peta-approved.de/wp-content/uploads/firmen-die-nicht-an-tieren-testen.pdf",
+   "https://crueltyfree.peta.org/search/alterra/",
+   "https://www.rossmann.de/de/fp/m/fp_kosmetik-vegan"
+  ]
+ },
+ {
+  "brand": "Cien",
+  "aliases": [
+   "CIEN"
+  ],
+  "owner": "Lidl",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Nur Lidl GB (UK-Eigenmarken) ist bei Cruelty Free International zugelassen; für die in Deutschland verkaufte Cien-Ware ist das nicht belegt. Bei PETA nicht gefunden.",
+  "sources": [
+   "https://www.crueltyfreeinternational.org/approved-brands/listing/lidl/",
+   "https://www.grocerygazette.co.uk/2022/01/20/lidl-approved-by-cruelty-free-international/",
+   "https://crueltyfree.peta.org/search/cien/"
+  ]
+ },
+ {
+  "brand": "Lacura",
+  "aliases": [
+   "LACURA"
+  ],
+  "owner": "Aldi",
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Nur Aldi UK ist mit allen Eigenmarken bei Cruelty Free International zugelassen; für Aldi Nord/Süd in Deutschland ist das nicht belegt. Bei PETA nicht gefunden.",
+  "sources": [
+   "https://www.crueltyfreeinternational.org/approved-brands/listing/aldi-uk/",
+   "https://crueltyfree.peta.org/search/lacura/"
+  ]
+ },
+ {
+  "brand": "Primark",
+  "aliases": [],
+  "owner": "Primark",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "Leaping Bunny",
+    "url": "https://www.primark.com/de-de/cruelty-free-international",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Laut Primark sind alle Kosmetik- und Körperpflege-Eigenmarkenprodukte im Programm von Cruelty Free International zugelassen (fester Stichtag, Lieferantenüberwachung).",
+  "sources": [
+   "https://www.primark.com/de-de/cruelty-free-international"
+  ]
+ },
+ {
+  "brand": "Frosch",
+  "aliases": [
+   "Frosch Reiniger"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Bei PETA nicht gefunden; kein Tierversuchs-Siegel belegt.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/frosch/"
+  ]
+ },
+ {
+  "brand": "Sonett",
+  "aliases": [
+   "SONETT"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/sonett/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/sonett/"
+  ]
+ },
+ {
+  "brand": "Sodasan",
+  "aliases": [
+   "SODASAN"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/sodasan/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/sodasan/"
+  ]
+ },
+ {
+  "brand": "everdrop",
+  "aliases": [
+   "Everdrop"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/everdrop/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik",
+   "haushalt"
+  ],
+  "note": "Bei PETA als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/everdrop/"
+  ]
+ },
+ {
+  "brand": "Klar",
+  "aliases": [
+   "KLAR",
+   "Klar Seifen"
+  ],
+  "owner": "Klar Seifen",
+  "parent": null,
+  "status": "cruelty-free",
+  "certs": [
+   {
+    "name": "PETA Beauty Without Bunnies",
+    "url": "https://crueltyfree.peta.org/company/klar-seifen/",
+    "checked": "2026-12-13"
+   }
+  ],
+  "vegan": "unklar",
+  "parentTests": false,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik",
+   "haushalt"
+  ],
+  "note": "Bei PETA (Klar Seifen) als tierversuchsfrei gelistet.",
+  "sources": [
+   "https://crueltyfree.peta.org/company/klar-seifen/"
+  ]
+ },
+ {
+  "brand": "AlmaWin",
+  "aliases": [
+   "Almawin"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "haushalt"
+  ],
+  "note": "Bei PETA nicht gefunden; kein Siegel in dieser Prüfung belegt.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/almawin/"
+  ]
+ },
+ {
+  "brand": "ulrich natürlich",
+  "aliases": [
+   "ulrich naturlich",
+   "Ulrich"
+  ],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik",
+   "haushalt"
+  ],
+  "note": "Bei PETA nicht gefunden; kein Siegel in dieser Prüfung belegt.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/ulrich/"
+  ]
+ },
+ {
+  "brand": "Urtekram",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "kosmetik"
+  ],
+  "note": "Bei PETA nicht gefunden; kein Siegel in dieser Prüfung belegt.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/urtekram/"
+  ]
+ },
+ {
+  "brand": "Alnatura",
+  "aliases": [],
+  "owner": null,
+  "parent": null,
+  "status": "unklar",
+  "certs": [],
+  "vegan": "unklar",
+  "parentTests": null,
+  "chinaMainland": "unklar",
+  "categories": [
+   "lebensmittel",
+   "kosmetik"
+  ],
+  "note": "Bei PETA nicht gelistet. Hinweis: Leaping Bunny und PETA zertifizieren keine Lebensmittel – für Lebensmittel ist die Tierversuchsfrage meist kaum relevant.",
+  "sources": [
+   "https://crueltyfree.peta.org/search/alnatura/"
+  ]
+ }
+]

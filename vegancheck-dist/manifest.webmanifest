@@ -1,0 +1,24 @@
+{
+  "name": "VeganCheck – Barcode-Scanner",
+  "short_name": "VeganCheck",
+  "description": "Barcode scannen und sofort sehen, ob ein Produkt vegan ist. Kostenlos, mit Daten von Open Food Facts.",
+  "lang": "de",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./#scan",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07130c",
+  "theme_color": "#0f5132",
+  "categories": ["food", "lifestyle", "shopping", "health"],
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Verlauf", "short_name": "Verlauf", "url": "./#verlauf", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

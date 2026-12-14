@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "stand": "2026-12-13",
+  "anzahlMarken": 130,
+  "methodik": [
+    "Kuratierte Auswahl von 130 in Deutschland erhältlichen Kosmetik-, Drogerie- und Haushaltsmarken – keine Kopie einer Zertifizierungsliste.",
+    "Jede Marke wurde am 2026-12-13 einzeln über öffentlich abrufbare Seiten geprüft: PETA-Suche (crueltyfree.peta.org), Cruelty Free International / Leaping Bunny (approved-brands), Cruelty-Free Kitty (unabhängiger Blog, der Marken direkt befragt) sowie Hersteller- und Presseseiten.",
+    "Status 'cruelty-free': Leaping-Bunny- oder PETA-Listung, ODER eine konkrete Herstelleraussage ohne widersprechende Quelle (Zertifikat dann 'Hersteller-Angabe').",
+    "Status 'nicht-cruelty-free': Eine Quelle (PETA, Cruelty-Free Kitty) führt die Marke bzw. ihren Konzern als testend, z. B. weil Tests 'wo gesetzlich vorgeschrieben' zugelassen werden.",
+    "Status 'unklar': Widersprüchliche Quellen, nur Sekundärquellen, Marke hat PETAs Erklärung nicht unterschrieben oder ist nirgends gelistet. 'Unklar' heißt NICHT 'testet'.",
+    "Konzernmarken (parentTests=true): Die Marke selbst kann zertifiziert sein, während der Mutterkonzern noch testet bzw. testen lässt. Das wird getrennt angezeigt.",
+    "Cruelty-free ist nicht vegan: Das Feld 'vegan' beschreibt nur die Inhaltsstoffe laut Quelle."
+  ],
+  "rechtlicherHintergrund": {
+    "euVerbot": "Seit März 2013 dürfen in der EU keine Kosmetika verkauft werden, deren Endprodukt oder Inhaltsstoffe zur Erfüllung der Kosmetikverordnung an Tieren getestet wurden. Inhaltsstoffe, die auch anderswo eingesetzt werden, dürfen für andere Zwecke (z. B. REACH-Chemikalienrecht, Arbeitsschutz) weiterhin an Tieren getestet werden, und Tests für Drittlandsmärkte bleiben möglich. 'In der EU verboten' ist daher kein Zertifikat.",
+    "china2021": "Seit 1. Mai 2021 können importierte 'allgemeine' Kosmetika in China unter Bedingungen ohne Pflicht-Tierversuch registriert werden; 'Spezialkosmetik' (z. B. Sonnenschutz, Haarfarben) braucht weiter Tests. Nachmarkt-Kontrollen (Post-Market-Tests) sind weiter möglich, deshalb werten manche Prüfer stationären Verkauf in Festland-China weiterhin als Ausschlussgrund. Cross-Border-E-Commerce benötigt keine Registrierung.",
+    "quellen": [
+      "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/was-bedeuten-die-kosmetiksiegel-26387",
+      "https://www.peta.org/news/new-cruelty-free-china-regulation-2/",
+      "https://www.crueltyfreekitty.com/faq/"
+    ]
+  },
+  "auffaelligkeiten": [
+    "Logocos (Sante, Logona, Heliotrop) wurde im März 2023 von L'Oréal an CoBe Capital verkauft; PETA führt die Marken noch mit '(L'Oreal)'.",
+    "dm verkauft Balea, alverde und Dontodent seit Dezember 2025 per Cross-Border-E-Commerce in China.",
+    "Garnier: bei Cruelty Free International gelistet, bei PETA als 'nicht unterschrieben' geführt.",
+    "Aldi und Lidl: Leaping-Bunny-Zulassung gilt nur für Aldi UK bzw. Lidl GB, nicht nachweislich für die deutschen Eigenmarken (Lacura, Cien).",
+    "St. Ives wird von PETA unter dem Eigentümer Evermark geführt (früher Unilever).",
+    "Cruelty-Free Kitty widerspricht sich bei mehreren Marken (Herbal Essences, Simple, Rituals, Dove) zwischen Text und Übersichtstabelle."
+  ],
+  "certs": [
+    {
+      "id": "Leaping Bunny",
+      "name": "Leaping Bunny (Cruelty Free International / HCS)",
+      "description": "Weder Endprodukt noch Inhaltsstoffe dürfen vom Unternehmen oder in seinem Auftrag an Tieren getestet werden; fester, selbst gewählter Stichtag; Lieferanten bestätigen schriftlich; Kontrollsystem wird unabhängig auditiert.",
+      "url": "https://www.crueltyfreeinternational.org/approved-brands/",
+      "searchUrl": "https://www.crueltyfreeinternational.org/approved-brands/",
+      "infoUrl": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/was-bedeuten-die-kosmetiksiegel-26387"
+    },
+    {
+      "id": "PETA Beauty Without Bunnies",
+      "name": "PETA – Beauty Without Bunnies / Cruelty-Free List",
+      "description": "Unternehmen unterschreibt eine Erklärung, dass weder Inhaltsstoffe noch Endprodukte – auch nicht durch Lieferanten oder Dritte – an Tieren getestet werden, nirgendwo auf der Welt. Keine regelmäßigen externen Audits. PETA führt zudem Listen 'testet' und 'Working for Regulatory Change' (testet nur, wo gesetzlich vorgeschrieben).",
+      "url": "https://crueltyfree.peta.org/",
+      "searchUrl": "https://crueltyfree.peta.org/",
+      "infoUrl": "https://crueltyfree.peta.org/"
+    },
+    {
+      "id": "Vegan Society",
+      "name": "Vegan Trademark (The Vegan Society, 'Veganblume')",
+      "description": "Keine tierischen Inhaltsstoffe; Produkte und Inhaltsstoffe dürfen nicht an Tieren getestet sein oder werden – auch keine gesetzlich vorgeschriebenen Tests –, soweit vom Unternehmen veranlasst oder kontrolliert.",
+      "url": "https://www.vegansociety.com/search/products",
+      "searchUrl": "https://www.vegansociety.com/search/products",
+      "infoUrl": "https://www.vegansociety.com/trademark/vegan-trademark-standards"
+    },
+    {
+      "id": "V-Label",
+      "name": "V-Label (vegan/vegetarisch)",
+      "description": "Kennzeichnet vegane/vegetarische Produkte, vor allem Lebensmittel. Die Startseite macht keine Aussage zu Tierversuchen – kein Tierversuchs-Siegel.",
+      "url": "https://www.v-label.com/general-information/licensed-products/",
+      "searchUrl": "https://www.v-label.com/general-information/licensed-products/",
+      "infoUrl": "https://www.v-label.com/"
+    },
+    {
+      "id": "NATRUE",
+      "name": "NATRUE (Naturkosmetik)",
+      "description": "Naturkosmetik-Standard; weitet laut Verbraucherzentrale das EU-Tierversuchsverbot auf Länder außerhalb der EU aus. Kein reines Tierversuchssiegel, keine Lieferantenaudits wie bei Leaping Bunny.",
+      "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/was-bedeuten-die-kosmetiksiegel-26387",
+      "searchUrl": null,
+      "infoUrl": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/was-bedeuten-die-kosmetiksiegel-26387"
+    },
+    {
+      "id": "COSMOS",
+      "name": "COSMOS (BDIH, Ecocert u. a.)",
+      "description": "Naturkosmetik-/Bio-Standard (Rohstoffe, verbotene Stoffe). Kein eigenständiges Tierversuchssiegel.",
+      "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/was-bedeuten-die-kosmetiksiegel-26387",
+      "searchUrl": null,
+      "infoUrl": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/produkte/was-bedeuten-die-kosmetiksiegel-26387"
+    },
+    {
+      "id": "Choose Cruelty Free",
+      "name": "Choose Cruelty Free (Australien)",
+      "description": "Australisches Programm; hier nur übernommen, wo eine geprüfte Quelle es nennt.",
+      "url": "https://www.crueltyfreekitty.com/brands/sukin/",
+      "searchUrl": null,
+      "infoUrl": "https://www.crueltyfreekitty.com/brands/sukin/"
+    },
+    {
+      "id": "Hersteller-Angabe",
+      "name": "Hersteller-Angabe (kein Siegel)",
+      "description": "Eigenerklärung des Unternehmens – nicht unabhängig geprüft.",
+      "url": null,
+      "searchUrl": null,
+      "infoUrl": null
+    }
+  ],
+  "selfCheck": [
+    {
+      "name": "Leaping Bunny / Cruelty Free International",
+      "url": "https://www.crueltyfreeinternational.org/approved-brands/"
+    },
+    {
+      "name": "PETA Cruelty-Free-Suche",
+      "url": "https://crueltyfree.peta.org/"
+    },
+    {
+      "name": "Vegan Society Produktsuche",
+      "url": "https://www.vegansociety.com/search/products"
+    },
+    {
+      "name": "V-Label lizenzierte Produkte",
+      "url": "https://www.v-label.com/general-information/licensed-products/"
+    }
+  ],
+  "disclaimer": "Alle Angaben ohne Gewähr. Status kann sich durch Übernahmen, neue Märkte oder Richtlinienänderungen jederzeit ändern. Die Datenbank ersetzt nicht die Prüfung in den offiziellen Datenbanken der Zertifizierer (Links oben). Marken- und Siegelnamen gehören ihren Inhabern; es besteht keine Verbindung zu den genannten Organisationen. Die Listen der Zertifizierer sind urheber- bzw. datenbankrechtlich geschützt und wurden nicht übernommen – nur einzelne Marken wurden geprüft und mit Quelle verlinkt."
+}
