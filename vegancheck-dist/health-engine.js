@@ -907,6 +907,10 @@ function checkIngredientsText(text, profile) {
 }
 
 /* ---------- nutritionAdvice ---------- */
+// Marker hochverarbeiteter Lebensmittel nach der NOVA-Definition (Monteiro et al.): Proteinisolate/-hydrolysate,
+// modifizierte Stärke, Sirupe, Maltodextrin, Aromen, Emulgatoren, Verdickungs-, Süß-, Farbstoffe, Geschmacksverstärker, gehärtete Fette.
+const NOVA4_MARKER_RE = /(?<!\p{L})(?:[\p{L}-]*protein(?:isolat|hydrolysat)\p{L}*|[\p{L}-]*(?:isolate|hydroly[sz]ed protein)|modifizierte stärke|modified starch|glu(?:k|c)ose(?:-fru(?:k|c)tose)?-?sirup|glucose syrup|invertzuckersirup|maltodextrin|(?:natürliche[sn]? )?aroma(?:en)?|flavou?rings?|emulgator(?:en)?|emulsifiers?|verdickungsmittel|thickeners?|süßungsmittel|sweeteners?|farbstoffe?|colou?rs?|geschmacksverstärker|flavou?r enhancers?|gehärtet\p{L}*|hydrogenated)(?!\p{L})/iu;
+
 function isBeverage(cats) {
   // "plant-based-foods-and-beverages" ist eine Sammelkategorie für alle pflanzlichen Lebensmittel – kein Getränk.
   return cats.some((c) => !/foods-and-beverages|beverages-and-beverages-preparations/.test(c) &&
@@ -925,7 +929,13 @@ function nutritionAdvice(product) {
   const gradeRaw = str(p.nutriscore_grade || p.nutrition_grades).toLowerCase();
   const nutriscore = /^[a-e]$/.test(gradeRaw) ? gradeRaw : null;
   const novaN = num(p.nova_group);
-  const nova = novaN >= 1 && novaN <= 4 ? Math.round(novaN) : null;
+  let nova = novaN >= 1 && novaN <= 4 ? Math.round(novaN) : null;
+  // Fehlt die NOVA-Gruppe, aus typischen Ultra-Verarbeitungs-Markern der Zutatenliste schätzen (nur Gruppe 4 sicher erkennbar).
+  let novaEstimated = false, novaMarker = null;
+  if (nova === null) {
+    const m = NOVA4_MARKER_RE.exec(ingredientsText(p));
+    if (m) { nova = 4; novaEstimated = true; novaMarker = m[0].trim(); }
+  }
 
   const LV = { low: 'niedrig', moderate: 'mittel', high: 'hoch' };
   const levels = LEVEL_KEYS.map(({ key, label }) => {
@@ -1014,7 +1024,9 @@ function nutritionAdvice(product) {
     else if (pct >= 12) add('good', 'Proteinquelle (' + Math.round(pct) + ' % der Energie aus Eiweiß).', 44);
   }
   // Verarbeitung & Fett
-  if (nova === 4) add('info', 'Stark verarbeitetes Lebensmittel (NOVA 4) – enthält typischerweise industriell hergestellte Zutaten oder Zusatzstoffe.', 40);
+  if (nova === 4) add('info', novaEstimated
+    ? 'Vermutlich stark verarbeitet (NOVA 4, geschätzt) – enthält „' + novaMarker + '“, eine typisch industrielle Zutat.'
+    : 'Stark verarbeitetes Lebensmittel (NOVA 4) – enthält typischerweise industriell hergestellte Zutaten oder Zusatzstoffe.', 40);
   if (nova === 1) add('good', 'Unverarbeitet bzw. minimal verarbeitet (NOVA 1).', 42);
   const fat = lv('fat');
   if (fat.level === 'hoch' && fat.per100 !== null) add('info', 'Hoher Fettgehalt (' + fmt(fat.per100) + ' g je ' + unitText + ') – entsprechend energiereich.', 38);
@@ -1022,7 +1034,7 @@ function nutritionAdvice(product) {
 
   tips.sort((a, b) => b.prio - a.prio);
   return {
-    nutriscore, nova, levels, highlights,
+    nutriscore, nova, novaEstimated, per: unitText, drink, levels, highlights,
     tips: tips.slice(0, 6).map(({ level, text }) => ({ level, text })),
     disclaimer: DISCLAIMER
   };
