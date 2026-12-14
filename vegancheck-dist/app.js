@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '1.5.1';
+  var APP_VERSION = '1.6.0';
   var ZXING_URL = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js';
   var OFF_FIELDS = [
     'code', 'product_name', 'product_name_de', 'generic_name', 'brands',
@@ -1177,7 +1177,7 @@
         return;
       }
       ManualSheet.close();
-      openProduct(norm.code);
+      onScanned(norm.code);
     }
   };
 
@@ -1186,6 +1186,149 @@
   // ---------------------------------------------------------------------------
   var currentCode = null;
   var loadToken = 0;
+
+  /** Zentrale Weiche für gescannte/eingegebene Barcodes: Schnellerfassung oder Ergebnisseite. */
+  function onScanned(code) {
+    if (Quick.active) Quick.open(code);
+    else openProduct(code);
+  }
+
+  // ---------------------------------------------------------------------------
+  // Schnellerfassung: Barcode scannen → Zutatenliste fotografieren → speichern → nächster
+  // ---------------------------------------------------------------------------
+  var Quick = {
+    active: false,
+    count: 0,
+    code: null,
+    token: 0,
+    fromOcr: false,
+    init: function () {
+      var self = this;
+      try { this.active = sessionStorage.getItem('vc.quick') === '1'; this.count = Number(sessionStorage.getItem('vc.quick.n')) || 0; } catch (e) { /* egal */ }
+      $('quick-start').addEventListener('click', function () { self.toggle(); });
+      $('quick-end').addEventListener('click', function () { self.setActive(false); });
+      if ($('own-quick')) $('own-quick').addEventListener('click', function () { self.setActive(true); location.hash = '#scan'; });
+      $('quick-skip').addEventListener('click', function () { self.close(true); });
+      $('quick-sheet').addEventListener('click', function (e) { if (e.target === this) self.close(true); });
+      $('quick-form').addEventListener('submit', function (e) { e.preventDefault(); self.save(); });
+      $('quick-text').addEventListener('input', function () { $('quick-error').textContent = ''; });
+      $('quick-photo').addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('quick-file').click(); } });
+      $('quick-file').addEventListener('change', function () {
+        var f = this.files && this.files[0]; this.value = '';
+        if (f) self.ocr(f);
+      });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('quick-sheet').hidden) self.close(true); });
+      this.render();
+    },
+    persist: function () {
+      try { sessionStorage.setItem('vc.quick', this.active ? '1' : '0'); sessionStorage.setItem('vc.quick.n', String(this.count)); } catch (e) { /* egal */ }
+    },
+    toggle: function () { this.setActive(!this.active); },
+    setActive: function (on) {
+      if (!on && this.active && this.count) toast('Schnellerfassung beendet – ' + this.count + ' Produkt' + (this.count === 1 ? '' : 'e') + ' gespeichert');
+      this.active = !!on;
+      if (on) { this.count = 0; toast('Schnellerfassung an: Barcode scannen, dann die Zutatenliste fotografieren.', 3800); }
+      this.persist();
+      this.render();
+    },
+    render: function () {
+      $('quick-bar').hidden = !this.active;
+      $('quick-count').textContent = String(this.count);
+      $('quick-start').setAttribute('aria-pressed', this.active ? 'true' : 'false');
+      $('quick-start-label').textContent = this.active ? 'Schnellerfassung beenden' : 'Schnellerfassung starten';
+    },
+    status: function (text, known) {
+      var el = $('quick-status');
+      el.textContent = text;
+      el.classList.toggle('is-known', !!known);
+    },
+    open: function (code) {
+      var self = this, token = ++this.token;
+      this.code = code; this.fromOcr = false;
+      $('quick-code').textContent = 'Barcode ' + code;
+      $('quick-text').value = '';
+      $('quick-text-label').textContent = 'Oder abtippen:';
+      $('quick-error').textContent = '';
+      $('quick-progress').hidden = true;
+      $('quick-sheet').hidden = false;
+      var own = OwnStore.get(code);
+      if (own) {
+        $('quick-text').value = own.text;
+        this.status('Du hast für dieses Produkt schon eine Zutatenliste gespeichert' + (own.name ? ' (' + own.name + ')' : '') + '. Du kannst sie ersetzen oder überspringen.', true);
+      } else {
+        this.status('Wird in den Datenbanken gesucht …');
+      }
+      setTimeout(function () { var b = $('quick-photo'); if (b && b.focus) b.focus(); }, 50);
+      var cached = Store.cache[code];
+      var lookup = cached && cached.product ? Promise.resolve({ status: cached.status, source: cached.source, product: cached.product })
+        : (navigator.onLine ? loadProduct(code) : Promise.reject(new Error('offline')));
+      lookup.then(function (r) {
+        if (token !== self.token) return;
+        if (!cached) Store.putEntry(code, { status: r.status, source: r.source, product: r.product, fetchedAt: Date.now() });
+        if (own) return;
+        var p = r.product, name = productName(p), brand = productBrand(p);
+        var label = name ? '„' + name + (brand ? ' · ' + brand : '') + '“' : 'Das Produkt';
+        if (r.status === 'found' && hasIngredients(p)) self.status(label + ' ist schon mit Zutatenliste in der Datenbank – Erfassung nicht nötig. Einfach überspringen.', true);
+        else if (r.status === 'found') self.status(label + ' ist bekannt, aber ohne Zutatenliste – bitte fotografieren.');
+        else self.status('Nicht in den Datenbanken – bitte Zutatenliste fotografieren.');
+      }).catch(function () {
+        if (token !== self.token || own) return;
+        self.status('Offline – Datenbank-Suche nicht möglich. Du kannst trotzdem erfassen.');
+      });
+    },
+    ocr: function (file) {
+      var self = this, token = this.token;
+      if (!window.VCSources || !window.VCSources.ocr) { $('quick-error').textContent = 'Texterkennung ist nicht verfügbar – bitte abtippen.'; return; }
+      var bar = $('quick-progress'), fill = $('quick-progress-fill'), txt = $('quick-progress-text');
+      function prog(pct, t) { bar.hidden = false; fill.style.width = Math.round(pct) + '%'; if (t) txt.textContent = t; }
+      prog(2, 'Texterkennung wird geladen … (beim ersten Mal einige MB)');
+      $('quick-photo').classList.add('is-busy');
+      window.VCSources.ocr.recognize(file, function (pr) {
+        if (pr.phase === 'laden') prog(2 + pr.progress * 38, 'Texterkennung wird geladen …');
+        else prog(40 + pr.progress * 60, 'Text wird erkannt … ' + Math.round(pr.progress * 100) + ' %');
+      }).then(function (r) {
+        if (token !== self.token) return;
+        bar.hidden = true;
+        if (r.text) {
+          $('quick-text').value = r.text; self.fromOcr = true;
+          $('quick-text-label').textContent = 'Erkannter Text – kurz prüfen, dann speichern:';
+          $('quick-save').focus();
+        } else {
+          $('quick-error').textContent = 'Kein Text erkannt. Gerade, scharf und hell fotografieren – oder abtippen.';
+        }
+      }).catch(function () {
+        if (token !== self.token) return;
+        bar.hidden = true;
+        $('quick-error').textContent = navigator.onLine ? 'Texterkennung fehlgeschlagen. Bitte erneut versuchen oder abtippen.'
+          : 'Die Texterkennung muss einmal online geladen werden. Bitte abtippen.';
+      }).finally(function () { $('quick-photo').classList.remove('is-busy'); });
+    },
+    save: function () {
+      var text = str($('quick-text').value);
+      if (text.length < 3) { $('quick-error').textContent = 'Bitte Zutatenliste fotografieren oder abtippen – oder „Überspringen“.'; $('quick-text').focus(); return; }
+      var code = this.code;
+      var base = Store.cache[code] || { status: 'missing', source: null, product: null, fetchedAt: Date.now() };
+      Store.putEntry(code, Object.assign({}, base, { manualText: text.slice(0, 5000), manualSource: this.fromOcr ? 'ocr' : 'manual' }));
+      this.count++; this.persist(); this.render();
+      var verdict = '', vkey = 'unbekannt';
+      try { if (engineAvailable()) { var v = window.VeganEngine.analyzeIngredientsText(text); if (v && VERDICTS[v.verdict]) { vkey = v.verdict; verdict = ' – ' + VERDICTS[v.verdict].label; } } } catch (e) { /* egal */ }
+      var hp = null;
+      try { if (healthAvailable() && Profile.data.entries.length) hp = window.HealthEngine.checkIngredientsText(text, Profile.data).status; } catch (e) { /* egal */ }
+      var bp = base.product;
+      Store.addHistory({ code: code, name: productName(bp) || 'Eigene Erfassung', brand: productBrand(bp),
+        img: bp ? safeImageUrl(bp.image_front_small_url || bp.image_front_url) : '', verdict: vkey, health: hp, ts: Date.now() });
+      toast('Gespeichert' + verdict + ' (' + this.count + ')');
+      this.close(false);
+    },
+    close: function (skipped) {
+      this.token++;
+      $('quick-sheet').hidden = true;
+      if (skipped) UI.scanHint('Übersprungen – nächstes Produkt scannen');
+      else UI.scanHint('Gespeichert – nächstes Produkt scannen');
+      $('camera').classList.remove('is-hit');
+      if (location.hash === '#scan' || location.hash === '' || location.hash === '#') Scanner.start();
+    }
+  };
 
   function openProduct(code) {
     var target = '#produkt-' + code;
@@ -1443,7 +1586,7 @@
     // --- Verlauf aktualisieren
     Store.addHistory({
       code: code,
-      name: name || (found ? 'Unbenanntes Produkt' : 'Unbekanntes Produkt'),
+      name: name || (entry.manualText ? 'Eigene Erfassung' : found ? 'Unbenanntes Produkt' : 'Unbekanntes Produkt'),
       brand: brand,
       img: found ? safeImageUrl(p.image_front_small_url || p.image_front_url) : '',
       verdict: result ? result.verdict : 'unbekannt',
@@ -2727,8 +2870,9 @@
 
     Scanner.onDetect = function (code) {
       UI.scanHint('Erkannt: ' + code);
-      openProduct(code);
+      onScanned(code);
     };
+    Quick.init();
 
     $('camera-start').addEventListener('click', function () { Scanner.start(); });
     $('torch-btn').addEventListener('click', function () { Scanner.toggleTorch(); });
@@ -2757,7 +2901,7 @@
         var norm = hit ? normalizeBarcode(hit.raw, hit.format) : null;
         if (norm && norm.code) {
           if (navigator.vibrate) { try { navigator.vibrate(60); } catch (e) { /* egal */ } }
-          openProduct(norm.code);
+          onScanned(norm.code);
         } else {
           toast('Kein Barcode erkannt. Foto näher und scharf aufnehmen – oder Nummer eingeben.', 4200);
         }
