@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '1.4.1';
+  var APP_VERSION = '1.4.2';
   var ZXING_URL = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js';
   var OFF_FIELDS = [
     'code', 'product_name', 'product_name_de', 'generic_name', 'brands',
@@ -1550,7 +1550,7 @@
   function fmtNum(v) {
     var n = Number(v);
     if (!isFinite(n)) return '–';
-    return n.toLocaleString('de-DE', { maximumFractionDigits: n < 10 ? 1 : 0 });
+    return n.toLocaleString('de-DE', { maximumFractionDigits: n > 0 && n < 1 ? 2 : n < 10 ? 1 : 0 });
   }
 
   function renderNutrition(n) {
@@ -1575,13 +1575,14 @@
       nbar.appendChild(h('span', { class: 'nv nv-' + g + (n.nova === g ? ' is-current' : ''), 'aria-hidden': 'true', text: String(g) }));
     });
     nb.appendChild(nbar);
-    nb.appendChild(h('p', { class: 'score-text', text: n.nova ? NOVA_TEXT[n.nova] : 'Nicht verfügbar' }));
+    nb.appendChild(h('p', { class: 'score-text', text: n.nova ? NOVA_TEXT[n.nova] + (n.novaEstimated ? ' (geschätzt aus den Zutaten)' : '') : 'Nicht verfügbar' }));
     scores.appendChild(nb);
     box.appendChild(scores);
 
     // Ampel
     if (n.levels.length) {
-      var ul = h('ul', { class: 'traffic', 'aria-label': 'Nährwerte je 100 g/ml' });
+      box.appendChild(h('p', { class: 'score-text per-note', text: 'Angaben je ' + (n.per || '100 g') + (n.drink ? ' · Ampel nach Grenzwerten für Getränke' : '') }));
+      var ul = h('ul', { class: 'traffic', 'aria-label': 'Nährwerte je ' + (n.per || '100 g') });
       n.levels.forEach(function (l) {
         var lvl = ['niedrig', 'mittel', 'hoch'].indexOf(l.level) !== -1 ? l.level : null;
         ul.appendChild(h('li', { class: 'tl tl-' + (lvl || 'none') },
