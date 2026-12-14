@@ -7,7 +7,7 @@
  */
 'use strict';
 
-var VERSION = 'v1.4.2';
+var VERSION = 'v1.5.0';
 var SHELL_CACHE = 'vc-shell-' + VERSION;
 var API_CACHE = 'vc-api-v1';
 var ASSET_CACHE = 'vc-assets-v1';
