@@ -6,7 +6,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '1.5.0';
+  var APP_VERSION = '1.5.1';
   var ZXING_URL = 'https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js';
   var OFF_FIELDS = [
     'code', 'product_name', 'product_name_de', 'generic_name', 'brands',
@@ -1421,7 +1421,9 @@
       }
     } else {
       links.appendChild(h('a', { class: 'link-row', href: addUrl, target: '_blank', rel: 'noopener' },
-        icon('i-plus'), 'Produkt bei Open Food Facts anlegen', icon('i-chevron', 'chev')));
+        icon('i-plus'), 'Lebensmittel bei Open Food Facts anlegen', icon('i-chevron', 'chev')));
+      links.appendChild(h('a', { class: 'link-row', href: 'https://world.openbeautyfacts.org/cgi/product.pl?type=add&code=' + encodeURIComponent(code), target: '_blank', rel: 'noopener' },
+        icon('i-plus'), 'Kosmetik bei Open Beauty Facts anlegen', icon('i-chevron', 'chev')));
     }
     content.appendChild(links);
 
