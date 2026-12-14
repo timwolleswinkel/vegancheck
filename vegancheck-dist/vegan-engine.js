@@ -550,10 +550,12 @@ const { analyzeProduct, analyzeIngredientsText, describeOrigin } = (function () 
   // Pflanzliche Präfixe, die "Milch" (bzw. Sahne/Käse/Joghurt …) aufheben
   const PLANT_MILK = 'kokos|kokosnuss|coco|coconut|cocco|mandel|almond|amande|mandorl[ae]|hafer|oat|oats|avoine|avena|haver|soja|soy|soya|soia|reis|rice|riz|riso|rijst|dinkel|spelt|cashew|erbsen|pea|haselnuss|hazelnut|nuss|nut|noix|pflanzen|plant|lupinen|lupin|hanf|hemp|kichererbsen|hirse|quinoa|kartoffel|potato|macadamia|pistazien|sesam|sesame|leinsamen|flax|erdnuss|peanut|vegan|veganer|vegane';
   // zusätzlich für "Butter": Kakao-, Shea-, Apfelbutter …
-  const PLANT_BUTTER = PLANT_MILK + '|kakao|cocoa|cacao|shea|karité|karite|sonnenblumen|sunflower|kürbiskern|apfel|apple|pflaumen|mango|seed|kernel|tahin|cashewkern';
+  // INCI (Kosmetik): "Butyrospermum Parkii (Shea) Butter", "Theobroma Cacao Seed Butter", "Mangifera Indica Seed Butter" …
+  const INCI_PLANT_BUTTER = 'parkii|butyrospermum|nucifera|indica|gratissima|europaea|argania|spinosa|murumuru|cupuacu|cupuaçu|grandiflorum|kokum|indica|illipe|shorea|garcinia|astrocaryum|irvingia|gabonensis|pentaclethra|madhuca|bassia|longifolia|orbignya|babassu|tucuma|ucuuba|virola|olive|olea|avocado|persea|aloe|fruit|nut|stearyl';
+  const PLANT_BUTTER = PLANT_MILK + '|kakao|cocoa|cacao|shea|karité|karite|sonnenblumen|sunflower|kürbiskern|apfel|apple|pflaumen|mango|seed|kernel|tahin|cashewkern|' + INCI_PLANT_BUTTER;
   const PLANT_RE = {
     milk: { prefix: new RegExp('(?:' + PLANT_MILK + ')-?$', 'u'), before: new RegExp('(?:' + PLANT_MILK + ')[\\s-]*$', 'u') },
-    butter: { prefix: new RegExp('(?:' + PLANT_BUTTER + ')-?$', 'u'), before: new RegExp('(?:' + PLANT_BUTTER + ')[\\s-]*$', 'u') }
+    butter: { prefix: new RegExp('(?:' + PLANT_BUTTER + ')-?$', 'u'), before: new RegExp('(?:' + PLANT_BUTTER + ')\\)?[\\s-]*$', 'u') }
   };
 
   // Wörter, die einen tierischen Treffer generell aufheben (Ersatzprodukte)
