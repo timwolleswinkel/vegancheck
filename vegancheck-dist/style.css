@@ -990,3 +990,12 @@ mark.hx-warn { text-decoration-style: dashed; }
   }
   .laser { animation: none !important; }
 }
+
+/* Eigene Zutatenlisten */
+.own-card .usda-buttons{margin-top:12px}
+.own-list{list-style:none;margin:8px 0 0;padding:0}
+.own-item{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--line, rgba(127,127,127,.2))}
+.own-link{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit;min-height:44px;justify-content:center}
+.own-name{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.own-sub{font-size:13px;opacity:.7}
+.own-import{margin-top:12px;display:grid;gap:8px}
